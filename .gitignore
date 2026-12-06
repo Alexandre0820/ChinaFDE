@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 原始大文件（可从源站重新抓取；仓库只保留构建产物与构建脚本）
+assets/china_raw.json
+
+# Python
+__pycache__/
+*.pyc

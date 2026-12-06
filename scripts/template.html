@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国 AI 部署服务商地图（MVP · 带地图版）</title>
+<meta name="description" content="收录以 AI 部署为主业的中国服务商：地图视图 + 公司名录 + 详情证据链。含官网验证分级、ICP 备案与公开证据链接。">
+<style>
+:root{--bg:#faf9f7;--fg:#1a1a1a;--mut:#6b6b6b;--line:#e5e2dd;--card:#ffffff;--acc:#1a5c3f;--acc2:#c8a24b;--tag:#eef3ef}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;background:rgba(250,249,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:9}
+.top .wrap{display:flex;align-items:center;gap:14px;height:54px}
+.brand{font-weight:600;letter-spacing:.5px}
+.brand small{color:var(--mut);font-weight:400;margin-left:8px}
+.topstats{display:flex;gap:14px;margin-left:auto;font-size:13px;color:var(--mut)}
+.topstats b{color:var(--fg)}
+.hero{padding:52px 0 6px}
+.hero h1{font-size:30px;line-height:1.3;letter-spacing:1px}
+.hero p.sub{color:var(--mut);margin-top:10px;max-width:760px}
+.criteria{margin:20px 0 4px;border-left:3px solid var(--acc);padding:10px 16px;background:var(--card);font-size:14px;color:var(--mut)}
+.criteria b{color:var(--fg)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 10px}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 13px;font-size:13px;cursor:pointer;color:var(--fg)}
+.pill.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.toolbar input{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:13px;width:200px;background:var(--card);color:var(--fg);outline:none}
+.toolbar input:focus{border-color:var(--acc)}
+.toolbar select{border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:13px;background:var(--card);color:var(--fg)}
+.count{margin-left:auto;font-size:13px;color:var(--mut)}
+.duo{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin:8px 0 40px;align-items:start}
+.mapbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;position:relative}
+.mapbox .mh{display:flex;align-items:baseline;gap:10px;padding:6px 8px 2px}
+.mapbox .mh b{font-size:14px}
+.mapbox .mh span{font-size:12px;color:var(--mut)}
+.mapbox svg{display:block;width:100%;height:auto}
+.bubble{cursor:pointer}
+.bubble circle{fill:var(--acc);fill-opacity:.82;stroke:#fff;stroke-width:1.5;transition:fill-opacity .2s}
+.bubble.dim circle{fill-opacity:.14}
+.bubble text{fill:var(--fg);font-size:12px;pointer-events:none}
+.bubble text.num{fill:#fff;font-size:11px;font-weight:600}
+.list{max-height:700px;overflow:auto;padding:2px 4px 2px 0}
+.row{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;transition:border-color .15s}
+.row:hover{border-color:var(--acc)}
+.avatar{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:13px;flex:0 0 30px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.row .ri{flex:1;min-width:0}
+.row .rn{font-weight:600;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row .rm{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .chev{color:var(--mut);font-size:15px}
+.badge{font-size:11px;border-radius:4px;padding:1px 6px}
+.badge.ok{background:#e8f1ec;color:var(--acc)}
+.badge.warn{background:#fdf3e3;color:#9a6d13}
+.badge.bad{background:#fbe9e7;color:#a33a2a}
+.tag{background:var(--tag);color:var(--acc);border-radius:5px;padding:1px 8px;font-size:12px;display:inline-block}
+.tag.gray{background:#f0efe9;color:var(--mut)}
+.tag.gold{background:#f7efe0;color:#8a6d1f}
+.news{border-top:1px solid var(--line);padding:28px 0 10px}
+.news h2,.about h2{font-size:20px;margin-bottom:12px;letter-spacing:.5px}
+.news li{margin:8px 0 8px 18px;color:#333;font-size:14px}
+.about{border-top:1px solid var(--line);padding:28px 0 60px;color:var(--mut);font-size:14px}
+.about code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:12px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mut);font-size:13px}
+.drawer{position:fixed;inset:0;z-index:50;visibility:hidden}
+.drawer.open{visibility:visible}
+.backdrop{position:absolute;inset:0;background:rgba(15,18,16,.35);opacity:0;transition:opacity .2s}
+.drawer.open .backdrop{opacity:1}
+.panel{position:absolute;top:0;right:0;height:100%;width:min(440px,94vw);background:var(--bg);border-left:1px solid var(--line);transform:translateX(102%);transition:transform .25s ease;overflow:auto;padding:24px}
+.drawer.open .panel{transform:none}
+.panel .close{position:absolute;top:14px;right:16px;border:1px solid var(--line);background:var(--card);border-radius:999px;width:30px;height:30px;font-size:15px;cursor:pointer;color:var(--mut)}
+.panel .plogo{width:52px;height:52px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:22px}
+.panel .plogo img{width:100%;height:100%;object-fit:cover}
+.panel h3{font-size:20px;margin-top:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.panel .ptags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.panel .pol{font-size:14px;color:#333;margin:8px 0 14px;font-weight:500}
+.panel .pdesc{font-size:14px;color:#444;border-top:1px dashed var(--line);padding-top:12px}
+.panel .pnote{font-size:13px;color:#8a6d1f;margin-top:10px}
+.panel .pmeta{font-size:13px;color:var(--mut);margin-top:12px;line-height:1.9}
+.panel .pacts{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:6px 14px;font-size:13px;cursor:pointer;display:inline-block}
+.btn.primary{background:var(--acc);color:#fff;border-color:var(--acc)}
+.panel .pev{margin-top:14px;font-size:13px}
+.panel .pev a{display:block;margin:4px 0}
+@media(max-width:900px){.duo{grid-template-columns:1fr}.list{max-height:none}.topstats{display:none}.hero h1{font-size:24px}.toolbar input{flex:1}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="brand">中国 AI 部署服务商地图<small>China AI Deployment Map · MVP</small></span>
+<a class="rank-entry" href="ranking.html" style="margin-left:14px;font-size:13px;background:var(--acc);color:#fff;border-radius:999px;padding:3px 12px">观察榜 v1</a><div class="topstats"><span><b id="st-co">—</b> 家</span><span><b id="st-sec">—</b> 类</span><span><b id="st-ct">—</b> 城市</span><span><b id="st-list">—</b> 家已上市</span></div></div></header>
+
+<div class="wrap">
+<section class="hero">
+<h1>把 AI 从试点带进生产的中国公司</h1>
+<p class="sub">收录以 AI 部署为主业的服务商——AI 咨询实施、数据与 AI 工程、平台自带交付、IT 服务商转型、大模型厂部署，以及 Agent 原生的小型交付商。地图下每个气泡是一组同城公司，点击气泡或右侧公司卡片查看详情与证据链。结合中国数据源（ICP 备案、招标、公开报道）构建收录与验证体系。</p>
+<div class="criteria"><b>收录标准（中国版）：</b>① AI 是主业，不是大机构里的一个部门；② 围绕客户把 AI 用起来——咨询建议、定制开发、驻场团队、托管运营都算；卖自助软件许可的不算；③ 独立实体且有公开证据——具名客户、中标公告、融资披露、官网可验证。</div>
+</section>
+
+<div class="toolbar">
+<div class="pill on" data-sector="all">全部</div>
+<div class="pill" data-sector="cons">AI 咨询与实施</div>
+<div class="pill" data-sector="dataeng">数据与 AI 工程</div>
+<div class="pill" data-sector="plat">平台 + 自有工程师交付</div>
+<div class="pill" data-sector="itsv">IT 服务商 AI 转型</div>
+<div class="pill" data-sector="lab">大模型厂部署</div>
+<div class="pill" data-sector="edge">边界案例</div>
+<select id="prov"><option value="all">全部城市</option></select>
+<input id="q" type="search" placeholder="搜索名称 / 描述 / 城市…">
+<span class="count" id="count"></span>
+</div>
+
+<div class="duo">
+<div class="mapbox"><div class="mh"><b>公司分布</b><span>气泡大小 = 该城市收录公司数 · 点击气泡按城市筛选</span></div><div id="map"></div></div>
+<div class="list" id="list"></div>
+</div>
+
+<section class="bench" id="bench">
+<h2>市场基准</h2><p style="font-size:13px;margin:-4px 0 8px"><a href="ranking.html"><b>FDE 交付商观察榜 v1 →</b></a><span style="color:var(--mut)">（54 家五维评分，公式公开）</span></p>
+<p class="bench-sub">每个数字都注明统计口径。中国市场的并购价格披露极少（暗盘为主），因此以"已披露的营收与订单事实"为基准，随每周更新补充。</p>
+<div class="bench-grid">
+<div class="bench-cell"><b id="b-listed">—</b><span>已上市（披露营收与订单最全）</span></div>
+<div class="bench-cell"><b id="b-verified">—</b><span>官网已验证（curl/真浏览器）</span></div>
+<div class="bench-cell"><b id="b-fde">—</b><span>Agent 原生/FDE 风格交付商</span></div>
+<div class="bench-cell"><b id="b-cities">—</b><span>覆盖城市</span></div>
+</div>
+<table class="table bench-table">
+<tr><th>披露事实</th><th>口径</th><th>来源</th></tr>
+<tr><td>第四范式 2024 年营收 52.6 亿元，2025.3–9 公开大订单 47 个</td><td>港股年报与公开统计</td><td><a href="https://xueqiu.com/4329405163/354206466" target="_blank" rel="noopener">雪球 ↗</a></td></tr>
+<tr><td>第四范式单笔近 10 亿元订单（≈2026Q1 营收 70%）</td><td>2026-06 披露</td><td><a href="https://xueqiu.com/2055266173/395009391" target="_blank" rel="noopener">雪球 ↗</a></td></tr>
+<tr><td>明略科技 2025H1 毛利率 55.9%，智能体业务 2024 年创收</td><td>招股书/头豹整理</td><td><a href="https://xueqiu.com/2055266173/395009391" target="_blank" rel="noopener">雪球 ↗</a></td></tr>
+<tr><td>企业级 AI Agent 市场规模 232 亿元（2025）</td><td>第一新声智库测算</td><td><a href="https://www.tmtpost.com/7637978.html" target="_blank" rel="noopener">钛媒体 ↗</a></td></tr>
+</table>
+</section>
+<style>
+.bench{border-top:1px solid var(--line);padding:28px 0 10px}
+.bench h2{font-size:20px;margin-bottom:8px;letter-spacing:.5px}
+.bench-sub{font-size:13px;color:var(--mut);margin-bottom:14px;max-width:720px}
+.bench-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.bench-cell{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.bench-cell b{display:block;font-size:22px;color:var(--acc)}
+.bench-cell span{font-size:12px;color:var(--mut)}
+.bench-table{width:100%;border-collapse:collapse;font-size:13px}
+.bench-table th{text-align:left;color:var(--mut);font-weight:400;padding:6px 8px;border-bottom:1px solid var(--line)}
+.bench-table td{padding:6px 8px;border-bottom:1px dashed var(--line);color:#333}
+</style>
+<section class="news">
+<h2>本周动态</h2>
+<ul id="newslist"></ul>
+<ul hidden><li><b>2026-06</b>　第四范式获单笔近 10 亿元订单，约为其 2026Q1 营收的 70%。<a href="https://xueqiu.com/2055266173/395009391" target="_blank" rel="noopener">雪球 ↗</a></li>
+<li><b>2025-11</b>　云蝠智能完成 A+ 轮数千万元融资，VoiceAgent 语音智能体方向。</li>
+<li><b>2025 末</b>　明略科技登陆港交所，定位"全球 Agentic AI 第一股"，2025H1 毛利率 55.9%。</li>
+<li><b>2023-03</b>　澜舟科技完成数亿元 Pre-A+ 轮，中关村科学城公司领投。<a href="https://www.langboat.com/about/news/2023031401" target="_blank" rel="noopener">官网 ↗</a></li>
+</ul>
+</section>
+
+<section class="about">
+<h2>关于本图</h2>
+<p>· 数据文件：<code>data/companies_curation.json</code> · <code>seed/</code>（原始扫描）— 增补公司只需加条目并跑 <code>scripts/fetch_batch.py</code> + <code>scripts/build_site_v3.py</code></p>
+<p>· 给 AI 工具的摘要：本页为"中国 AI 部署服务商"结构化名录，字段含官网/城市/类别/阶段/ICP 备案/证据链接/验证分级，数据可直接以 JSON 引用。</p>
+<p>· 验证分级：官网已验证（curl 或真浏览器确认）＞ 域名待核实（解析到无关内容）＞ 域名异常（在售/垃圾内容）＞ 待人工核验（真浏览器多协议尝试仍无法访问）。</p>
+</section>
+
+<footer>中国 AI 部署服务商地图 · 每周核验更新 · 数据与验证分级见"关于本图"<br>
+数据下载：<a href="data/companies.json" target="_blank">companies.json</a> · <a href="llms.txt" target="_blank">llms.txt</a> · <a href="llms-full.txt" target="_blank">llms-full.txt</a> · <a href="whats-new.html">动态</a> · <a href="feed.xml">RSS</a> · <a href="sitemap.xml">Sitemap</a>（给 AI 工具的完整索引）</footer>
+</div>
+
+<div class="drawer" id="drawer"><div class="backdrop" id="backdrop"></div><aside class="panel" id="panel"></aside></div>
+
+<script>__D3__</script>
+<script>
+const DATA=__DATA__;
+const GEO=__GEO__;
+const FAV=__FAVICONS__;
+const SEC_ORDER=["cons","dataeng","plat","itsv","lab","edge"];
+const hue=s=>{let h=0;for(const ch of s)h=(h*31+ch.codePointAt(0))>>>0;return h%360};
+function avatar(name,cls){
+  const f=FAV[name];
+  if(f)return `<span class="${cls}"><img src="${f}" alt="${name} logo"></span>`;
+  const bg=`hsl(${hue(name)},30%,52%)`;
+  return `<span class="${cls}" style="background:${bg}">${name[0]}</span>`;
+}
+function badge(st){
+  if(st==='ok')return '<span class="badge ok">官网已验证</span>';
+  if(st==='spam_domain')return '<span class="badge bad">域名异常·待人工</span>';
+  if(st==='domain_check')return '<span class="badge warn">域名待核实</span>';
+  return '<span class="badge warn">待人工核验</span>';
+}
+const list=document.getElementById('list');
+let sector='all',prov='all',q='';
+function visible(){
+  return DATA.companies.filter(c=>(sector==='all'||c.sector===sector)&&(prov==='all'||c.city===prov)&&(!q||(c.name+c.oneLiner+c.city+c.subVertical).toLowerCase().includes(q)));
+}
+function renderList(vs){
+  list.innerHTML=vs.map(c=>`
+    <div class="row" data-id="${c.id}">
+      ${avatar(c.name,'avatar')}
+      <div class="ri">
+        <div class="rn">${c.name} ${badge(c.siteStatus)}</div>
+        <div class="rm">${c.city} · ${c.sectorName} / ${c.subVertical}${c.stage?' · '+c.stage:''}</div>
+      </div>
+      <span class="chev">›</span>
+    </div>`).join('')||'<p style="color:var(--mut);font-size:13px;padding:12px">无匹配公司</p>';
+  document.getElementById('count').textContent=`${vs.length} / ${DATA.companies.length} 家`;
+}
+const mapBox=document.getElementById('map');
+let svg,bubbles;
+function drawMap(){
+  const W=Math.max(320,mapBox.clientWidth-16), H=Math.round(W*0.84);
+  const polys=GEO.features.filter(f=>f.geometry.type!=='GeometryCollection');
+  const lines=GEO.features.filter(f=>f.geometry.type==='GeometryCollection');
+  const bboxPoly={type:"Polygon",coordinates:[[[73,14],[73,54],[135.5,54],[135.5,14],[73,14]]]};
+  const proj=d3.geoMercator().fitExtent([[6,6],[W-6,H-6]],bboxPoly);
+  const path=d3.geoPath(proj);
+  svg=d3.create('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label','中国地图：公司城市分布气泡图');
+  svg.selectAll('path.prov').data(polys).join('path')
+     .attr('class','prov').attr('d',path)
+     .attr('fill','#f2efe9').attr('stroke','#ddd8d0').attr('stroke-width',0.8);
+  svg.selectAll('path.boundary').data(lines).join('path')
+     .attr('class','boundary').attr('d',path)
+     .attr('fill','none').attr('stroke','#b9b3a9').attr('stroke-width',0.9).attr('stroke-dasharray','3,2');
+  const rScale=d3.scaleSqrt().domain([1,44]).range([6,24]);
+  const byCity=d3.rollup(DATA.companies,v=>v.length,d=>d.city);
+  const xy={};DATA.companies.forEach(c=>xy[c.city]=[c.lng,c.lat]);
+  bubbles=svg.append('g');
+  const nodes=bubbles.selectAll('g.bubble').data([...byCity.entries()],d=>d[0]).join('g')
+    .attr('class','bubble').attr('data-city',d=>d[0]);
+  nodes.append('circle')
+    .attr('cx',d=>proj(xy[d[0]])[0]).attr('cy',d=>proj(xy[d[0]])[1])
+    .attr('r',d=>rScale(d[1]));
+  nodes.append('text').attr('class','num')
+    .attr('x',d=>proj(xy[d[0]])[0]).attr('y',d=>proj(xy[d[0]])[1]+4)
+    .attr('text-anchor','middle').text(d=>d[1]);
+  const LOFF={"上海":[24,4,'start'],"深圳":[20,14,'start'],"广州":[-20,14,'end'],"南京":[-22,2,'end']};
+  nodes.append('text')
+    .attr('x',d=>proj(xy[d[0]])[0]+((LOFF[d[0]]||[])[0]||0))
+    .attr('y',d=>proj(xy[d[0]])[1]+((LOFF[d[0]]||[])[1]??(rScale(d[1])+14)))
+    .attr('text-anchor',d=>((LOFF[d[0]]||[])[2]||'middle')).text(d=>d[0]);
+  nodes.append('title').text(d=>`${d[0]}：${d[1]} 家`);
+  nodes.on('click',(e,d)=>{prov=(prov===d[0])?'all':d[0];document.getElementById('prov').value=prov;apply();});
+  mapBox.textContent='';mapBox.appendChild(svg.node());
+  updateBubbles();
+}
+function updateBubbles(){
+  if(!bubbles)return;
+  const vs=visible();const cnt=d3.rollup(vs,v=>v.length,d=>d.city);
+  bubbles.selectAll('g.bubble').classed('dim',d=>!(cnt.get(d[0])>0));
+}
+const drawer=document.getElementById('drawer'),panel=document.getElementById('panel');
+function openDrawer(id){
+  const c=DATA.companies.find(x=>x.id===id);if(!c)return;
+  panel.innerHTML=`
+    <button class="close" id="pclose" aria-label="关闭">✕</button>
+    ${avatar(c.name,'plogo')}
+    <h3>${c.name} ${badge(c.siteStatus)}</h3>
+    <div class="ptags"><span class="tag">${c.sectorName}</span><span class="tag gray">${c.subVertical}</span><span class="tag gray">${c.city}</span>${c.stage?`<span class="tag gold">${c.stage}</span>`:''}${c.fdeHiring?'<span class="tag gold">在招 FDE</span>':''}</div>
+    <div class="pol">${c.oneLiner}</div>
+    <div class="pdesc">${c.description}</div>
+    ${c.note?`<div class="pnote">※ ${c.note}</div>`:''}
+    <div class="pmeta">ICP 备案：${c.icp||'待复核'}<br>城市：${c.city} · 坐标 ${c.lng.toFixed(2)}, ${c.lat.toFixed(2)}<br>证据条数：${c.evidence.length}</div>
+    <div class="pacts"><a class="btn primary" href="${c.website}" target="_blank" rel="noopener">官网 ↗</a><a class="btn" href="company/${c.id}.html" target="_blank" rel="noopener">静态详情页 ↗</a>${c.caictCert?`<a class="btn" href="https://aihub.caict.ac.cn/docs/9P49JxPnh5u8" target="_blank" rel="noopener">信通院评估佐证 ↗</a>`:''}</div>
+    <div class="pev"><b>证据链接</b>${c.evidence.length>1?c.evidence.slice(1).map(e=>`<a href="${e.url}" target="_blank" rel="noopener">· 新闻/订单佐证 ↗</a>`).join(''):'<span style="color:var(--mut)">（暂无公开报道补充，待管线B补齐）</span>'}</div>`;
+  drawer.classList.add('open');
+  document.getElementById('pclose').onclick=closeDrawer;
+}
+function closeDrawer(){drawer.classList.remove('open')}
+document.getElementById('backdrop').onclick=closeDrawer;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
+list.addEventListener('click',e=>{const r=e.target.closest('.row');if(r)openDrawer(r.dataset.id)});
+const pills=document.querySelectorAll('.pill');
+pills.forEach(p=>p.onclick=()=>{pills.forEach(x=>x.classList.remove('on'));p.classList.add('on');sector=p.dataset.sector;apply();});
+document.getElementById('prov').onchange=e=>{prov=e.target.value;apply();};
+document.getElementById('q').oninput=e=>{q=e.target.value.trim().toLowerCase();apply();};
+[...new Set(DATA.companies.map(c=>c.city))].sort().forEach(ct=>{const o=document.createElement('option');o.value=ct;o.textContent=ct;document.getElementById('prov').appendChild(o)});
+function apply(){renderList(visible());updateBubbles();}
+window.addEventListener('resize',()=>{clearTimeout(window.__rt);window.__rt=setTimeout(drawMap,180)});
+document.getElementById('st-co').textContent=DATA.stats.companies;
+document.getElementById('st-sec').textContent=DATA.stats.sectors;
+document.getElementById('st-ct').textContent=DATA.stats.cities;
+document.getElementById('st-list').textContent=DATA.stats.listed;
+document.getElementById('newslist').innerHTML=DATA.news.map(n=>`<li><b>${n.date}</b>　${n.text}${n.url?` <a href="${n.url}" target="_blank" rel="noopener">来源 ↗</a>`:''}</li>`).join('');
+drawMap();apply();
+</script>
+</body>
+</html>

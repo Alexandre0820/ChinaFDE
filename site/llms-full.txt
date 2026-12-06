@@ -1,0 +1,126 @@
+# 中国 AI 部署服务商地图 · 全量索引
+
+## AI 咨询与实施(37 家)
+- 明略科技(北京,营销与营运智能体)｜官网已验证｜已上市(HKEX)｜企业级数据智能与 Agentic AI 服务商，深耕营销与营运场景，2025 年末登陆港交所。｜详情 company/cn-001.html｜官网 https://mininglamp.com
+- 中科闻歌(北京,政务与媒体智能)｜官网已验证｜阶段未披露｜人工智能技术服务商：面向媒体、政务、安全输出大数据与认知智能解决方案。｜详情 company/cn-002.html｜官网 https://wenge.com
+- 达观数据(上海,文档智能)｜官网已验证｜阶段未披露｜文档智能服务商，以 NLP+RPA 为金融、政务客户做文档审核与知识管理。｜详情 company/cn-003.html｜官网 https://datagrand.com
+- 竹间智能(上海,对话式 AI)｜待人工核验｜阶段未披露｜NLP 与多模态情感计算，企业级对话式 AI 与认知应用。｜详情 company/cn-004.html｜官网 https://emotibot.com
+- 追一科技(深圳,数字员工与客服)｜官网已验证｜阶段未披露｜企业级大模型与数字员工提供商，主打客服、营销、运营场景。｜详情 company/cn-005.html｜官网 https://zhuiyi.ai
+- 循环智能(北京,会话智能)｜官网已验证｜阶段未披露｜企业级大模型应用与会话智能方案商，深耕销售与服务场景的人效提升。｜详情 company/cn-006.html｜官网 https://rcrai.com
+- 实在智能(杭州,RPA/数字员工)｜待人工核验｜阶段未披露｜RPA+Agent 厂商，'TARS' 大模型驱动的数字员工。｜详情 company/cn-007.html｜官网 https://aiare.ai
+- 来也科技(北京,RPA/数字员工)｜官网已验证｜阶段未披露｜RPA + 对话式 AI 平台（来也 UiBot），为政企客户构建数字化劳动力。｜详情 company/cn-008.html｜官网 https://laiye.com
+- 澜舟科技(北京,金融大模型)｜官网已验证｜Pre-A+，累计数亿元｜孟子大模型厂商，聚焦金融等领域的企业级智能体与可信 AI；周明（前 MSRA 副院长）2021 年创办。｜详情 company/cn-009.html｜官网 https://langboat.com
+- 壹沓科技(上海,供应链数字员工)｜待人工核验｜阶段未披露｜数字机器人 + 供应链大模型，物流与外贸场景。｜详情 company/cn-010.html｜官网 https://yiqitech.com
+- 澜码科技(上海,企业 Agent 平台)｜官网已验证｜阶段未披露｜企业级 Agent 平台（AskX），打造'专家数字员工'。｜详情 company/cn-011.html｜官网 https://lanmatech.com
+- 云徙科技(杭州,消费与汽车数字中台)｜官网已验证｜阶段未披露｜消费与汽车行业数字中台厂商，阿里云生态核心伙伴。｜详情 company/cn-027.html｜官网 https://dtyunxi.com
+- 百融云创(北京,金融风控 AI)｜待人工核验｜已上市(HKEX 6608)｜金融行业 AI 与风控云服务商，服务银行信贷全流程。｜详情 company/cn-028.html｜官网 https://brongtail.com
+- 同盾科技(杭州,智能风控)｜官网已验证｜阶段未披露｜智能风控与分析决策服务商，金融、政企风控大模型应用。｜详情 company/cn-029.html｜官网 https://tongdun.net
+- 云从科技(广州,人机协同操作系统)｜官网已验证｜已上市(A股科创板 688327)｜人机协同操作系统厂商，从计算机视觉延伸到行业大模型与智算交付。｜详情 company/cn-030.html｜官网 https://cloudwalk.com
+- 云知声(北京,医疗与物联大模型)｜官网已验证｜已上市(HKEX 9678)｜全栈 AGI 技术厂商，山海大模型在医疗、物联场景落地。｜详情 company/cn-031.html｜官网 https://unisound.com
+- 格灵深瞳(北京,计算机视觉)｜官网已验证｜已上市(A股科创板 688207)｜计算机视觉厂商，银行安防、体育教育场景 AI 交付。｜详情 company/cn-032.html｜官网 https://deepglint.com
+- 深兰科技(上海,自动驾驶与工业 AI)｜域名异常·待人工｜阶段未披露｜自动驾驶与工业智能化服务商，熊猫智能公交等交付案例。｜详情 company/cn-033.html｜官网 https://deepblue.ai
+- 澎思科技(北京,安防视觉)｜待人工核验｜阶段未披露｜AI 视觉与边缘计算，安防行业交付。｜详情 company/cn-034.html｜官网 https://pensees.ai
+- 特斯联(北京,AIoT 智慧城市)｜域名待核实｜阶段未披露｜AIoT 智慧城市服务商，泰坦智能计算平台。｜详情 company/cn-035.html｜官网 https://terminus.com.cn
+- 深演智能(北京,AI 营销决策)｜官网已验证｜已上市(A股创业板 300882)｜AI 营销决策服务商，服务品牌广告主。｜详情 company/cn-036.html｜官网 https://www.deepzero.com
+- 拓尔思(北京,NLP 与语义智能)｜官网已验证｜已上市(A股 300229)｜NLP 与大数据老牌厂商，媒体、政务、金融场景语义智能交付。｜详情 company/cn-049.html｜官网 https://www.trs.com.cn
+- 汉王科技(北京,OCR 与文本识别)｜官网已验证｜已上市(A股 002362)｜老牌 AI 厂商，文本识别与行业大模型交付。｜详情 company/cn-066.html｜官网 http://www.hanwang.com.cn
+- 弘玑 Cyclone(上海,RPA/数字员工)｜官网已验证｜阶段未披露｜RPA 头部厂商，数字员工 + 大模型 Agent。｜详情 company/cn-079.html｜官网 https://www.cyclone-robotics.com
+- 硅基智能(南京,数字人)｜域名待核实｜阶段未披露｜数字人厂商，大模型数字员工在金融政务交付。｜详情 company/cn-083.html｜官网 https://guiji.ai
+- 天壤科技(上海,Agent 基础设施)｜官网已验证｜阶段未披露｜Agent 基础设施厂商，'天壤小白'智能体平台。｜详情 company/cn-088.html｜官网 https://tianrang.com
+- 斑头雁智能(北京,企业 Agent 平台)｜待人工核验｜阶段未披露｜BetterYeah AI 智能体平台，小而美的企业 Agent 交付商。｜详情 company/cn-089.html｜官网 https://betteryeah.cn
+- 极简未来(北京,Agent 开发平台)｜待人工核验｜阶段未披露｜LinkAI 一站式智能体开发平台，个人与企业开发者生态。｜详情 company/cn-090.html｜官网 https://linkai.cn
+- 数商云(广州,电商数字化)｜官网已验证｜阶段未披露｜电商数字化咨询服务商，供应链大模型应用交付。｜详情 company/cn-099.html｜官网 https://shushangyun.com
+- 容智信息(上海,RPA/数字员工)｜待人工核验｜阶段未披露｜Hyper Agent 数字员工，RPA+大模型交付。｜详情 company/cn-100.html｜官网 https://irongz.com
+- 金智维(珠海,金融 RPA)｜待人工核验｜阶段未披露｜金融 RPA 头部，Ki-AgentS 企业级智能体。｜详情 company/cn-101.html｜官网 https://kinginsun.com
+- 中关村科金(北京,金融智能体)｜待人工核验｜阶段未披露｜得助智能体平台，金融营销服务场景交付。｜详情 company/cn-102.html｜官网 https://zoneke.com
+- 九科信息(北京,RPA/流程挖掘)｜待人工核验｜阶段未披露｜bit-Agent 智能体，RPA+流程挖掘交付。｜详情 company/cn-103.html｜官网 https://bit-agent.cn
+- 云蝠智能(南京,语音智能体)｜待人工核验｜阶段未披露｜VoiceAgent 语音智能体，AICC 呼叫中心交付。｜详情 company/cn-107.html｜官网 https://voicebot.cn
+- 农信数智(北京,农业大模型)｜官网已验证｜阶段未披露｜涉农数智化服务商，自研智农大模型为养殖与涉农金融场景交付。｜详情 company/cn-110.html｜官网 https://nxin.com
+- 锐安科技(北京,政企安全大模型)｜待人工核验｜阶段未披露｜网络安全与大数据服务商，睿智大模型为公安网信政企做私有化 AI 交付。｜详情 company/cn-111.html｜官网 https://ruan.com.cn
+- 网梯科技(北京,教育 AI 平台)｜官网已验证｜阶段未披露｜在线教育技术商，AI 智慧学习平台为高校职教交付。｜详情 company/cn-112.html｜官网 https://www.whaty.com
+
+## 数据与 AI 工程(12 家)
+- 九章云极(北京,AI 基础软件/MLOps)｜官网已验证｜阶段未披露｜DataCanvas AI 基础软件：数据科学平台与 MLOps，含交付服务。｜详情 company/cn-012.html｜官网 https://datacanvas.com
+- 星环科技(上海,数据平台与向量数据库)｜官网已验证｜已上市(A股科创板 688031)｜大数据基础平台厂商（Transwarp），向量数据库与大模型工具链，含行业交付。｜详情 company/cn-013.html｜官网 https://transwarp.cn
+- 神策数据(杭州,用户行为分析)｜官网已验证｜阶段未披露｜用户行为分析平台 + 数据建设服务。｜详情 company/cn-014.html｜官网 https://sensorsdata.cn
+- 数之联(成都,工业视觉)｜待人工核验｜阶段未披露｜工业大数据与 AI，面板/半导体质检场景。｜详情 company/cn-015.html｜官网 https://shuzhilian.com
+- 数梦工场(杭州,政务数据中台)｜待人工核验｜阶段未披露｜政务数据中台与城市大脑交付厂商。｜详情 company/cn-037.html｜官网 https://dtdream.com
+- 城云科技(杭州,城市大数据)｜域名待核实｜阶段未披露｜城市大数据与政务 AI 服务商。｜详情 company/cn-038.html｜官网 https://citycloud.com.cn
+- 每日互动(杭州,数据智能)｜官网已验证｜已上市(A股 300766)｜数据智能服务商（个推），消息推送起家转向数据中台与 AI 应用。｜详情 company/cn-039.html｜官网 https://getui.com
+- 神州信息(北京,金融科技)｜待人工核验｜已上市(A股 000555)｜金融科技与农业大数据服务商，神州数码系。｜详情 company/cn-040.html｜官网 https://dcnchina.com
+- 东方国信(北京,运营商与工业大数据)｜官网已验证｜已上市(A股 300166)｜大数据平台厂商，运营商、工业场景数据智能交付。｜详情 company/cn-050.html｜官网 https://www.bonc.com.cn
+- 优刻得(上海,云与智算)｜官网已验证｜已上市(A股科创板 688158)｜中立云厂商，智算与大模型解决方案。｜详情 company/cn-057.html｜官网 https://ucloud.cn
+- 青云科技(北京,云与 AI 算力)｜官网已验证｜已上市(A股科创板 688316)｜云厂商，AI 算力调度与大模型平台交付。｜详情 company/cn-058.html｜官网 https://qingcloud.com
+- 东方通(北京,中间件)｜官网已验证｜已上市(A股 300379)｜中间件龙头，信创与数据安全延伸 AI。｜详情 company/cn-067.html｜官网 https://tongtech.com
+
+## 平台 + 自有工程师交付(19 家)
+- 第四范式(北京,AI 平台)｜官网已验证｜已上市(HKEX)｜AI 平台 + 行业大模型交付（先知平台）；2025.3–9 公开可查大订单 47 个。｜详情 company/cn-016.html｜官网 https://4paradigm.com
+- 思谋科技(深圳,工业视觉)｜官网已验证｜阶段未披露｜智能制造视觉平台 + 交付，AI 质检出海（港深双总部）。｜详情 company/cn-017.html｜官网 https://smartmore.com
+- 创新奇智(青岛,工业视觉)｜官网已验证｜已上市(HKEX 2121)｜工业 AI 平台 MachineVision Pro，面向制造与金融的场景化 AI 交付。｜详情 company/cn-018.html｜官网 https://ainnovation.com
+- 中控技术(杭州,工业软件/时序大模型)｜官网已验证｜已上市(A股科创板 688777)｜工业 AI 领军，流程工业 TPT 时序大模型交付。｜详情 company/cn-061.html｜官网 https://www.supcon.com
+- 宝信软件(上海,钢铁工业互联网)｜待人工核验｜已上市(A股 600845)｜钢铁信息化龙头，xIn3Plat 工业互联网与 IDC。｜详情 company/cn-062.html｜官网 https://baosight.com.cn
+- 联影智能(上海,医疗影像 AI)｜官网已验证｜阶段未披露｜联影医疗旗下 AI，uAI 影像智能在数千家医院交付。｜详情 company/cn-075.html｜官网 https://www.united-imaging.com
+- 极飞科技(广州,农业科技)｜域名待核实｜阶段未披露｜农业无人机与机器人，农业 AI 精准作业交付。｜详情 company/cn-076.html｜官网 https://xfarm.cn
+- 梅卡曼德(北京,机器人视觉)｜官网已验证｜阶段未披露｜工业 3D 视觉+机器人， Mech-GPT 与拆垛分拣交付。｜详情 company/cn-077.html｜官网 https://mech-mind.com
+- 数坤科技(北京,医疗影像 AI)｜官网已验证｜阶段未披露｜医疗 AI '数字人体'，影像筛查在院端交付。｜详情 company/cn-078.html｜官网 https://shukun.com
+- 轻流(上海,无代码+Agent)｜官网已验证｜阶段未披露｜无代码平台 + 轻翼 AI 智能体，流程数字化交付。｜详情 company/cn-085.html｜官网 https://qingflow.com
+- 集简云(上海,集成自动化)｜官网已验证｜阶段未披露｜集成平台 + 语聚 AI 智能体，连接千款 SaaS。｜详情 company/cn-086.html｜官网 https://jijyun.cn
+- 语灵 Dify(苏州,开发者平台)｜官网已验证｜阶段未披露｜开源 LLM 应用开发平台 Dify 背后公司，企业版含交付。｜详情 company/cn-087.html｜官网 https://dify.ai
+- 科大讯飞(合肥,语音与行业大模型)｜官网已验证｜已上市(A股 002230)｜星火大模型厂商，教育/医疗/汽车行业交付体系庞大。｜详情 company/cn-093.html｜官网 https://iflytek.com
+- 海尔卡奥斯(青岛,工业互联网)｜官网已验证｜阶段未披露｜COSMOPlat 工业互联网平台，卡奥斯大模型交付。｜详情 company/cn-094.html｜官网 https://cosmoplat.com
+- 格创东智(深圳,工业互联网)｜官网已验证｜阶段未披露｜TCL 旗下工业智能，章鱼智脑半导体交付。｜详情 company/cn-095.html｜官网 https://getech.cn
+- 开普云(北京,政务智能体)｜官网已验证｜已上市(A股科创板 688228)｜政务内容与监测平台，开悟智能体中台交付。｜详情 company/cn-098.html｜官网 http://www.kaipuyun.cn
+- 联汇科技(杭州,多模态大模型)｜待人工核验｜阶段未披露｜多模态大模型厂商，OmAgent 平台交付。｜详情 company/cn-104.html｜官网 https://om-ai.cn
+- 极视角科技(深圳,算法商城)｜官网已验证｜已上市(HKEX 6636)｜AI 算法商城开创者，1500+ 视觉算法云边端交付。｜详情 company/cn-105.html｜官网 https://extremevision.com.cn
+- 阿丘科技(北京,工业视觉)｜官网已验证｜阶段未披露｜AIDI 工业质检平台，产业 AI 全栈交付。｜详情 company/cn-106.html｜官网 https://aqrose.com
+
+## IT 服务商 AI 转型(33 家)
+- 软通动力(北京,综合 IT 服务)｜官网已验证｜已上市(A股 301236)｜IT 服务商 AI 转型代表：软件与智能服务，深度绑定华为生态。｜详情 company/cn-019.html｜官网 https://isoftstone.com
+- 神州数码(北京,云与分销)｜官网已验证｜已上市(A股 000034)｜云与数字化服务商：MaaS、AI 基础设施分销 + 行业交付。｜详情 company/cn-020.html｜官网 https://www.digitalchina.com
+- 中软国际(北京,综合 IT 服务)｜官网已验证｜已上市(HKEX 0354)｜全栈全场景 AI 产品和服务提供商，解放号 + 鸿蒙生态交付。｜详情 company/cn-021.html｜官网 https://www.chinasofti.com
+- 汉得信息(上海,ERP 实施)｜官网已验证｜已上市(A股 300170)｜企业数字化咨询与实施，从 ERP 走向 AI 智能化改造。｜详情 company/cn-022.html｜官网 https://hand-china.com
+- 赛意信息(广州,泛 ERP 实施)｜待人工核验｜已上市(A股 300687)｜泛 ERP + 工业软件厂商的企业 AI 应用实施。｜详情 company/cn-023.html｜官网 https://chinasie.com
+- 能科科技(北京,智能制造)｜待人工核验｜已上市(A股 603859)｜智能制造与数字孪生，高端制造/军工 AI 交付。｜详情 company/cn-024.html｜官网 https://nkkj.com
+- 太极股份(北京,政务信创)｜域名待核实｜已上市(A股 002368)｜中电科旗下政企数字化服务龙头，政务云与信创交付。｜详情 company/cn-041.html｜官网 https://taiji.cn
+- 东软集团(沈阳,综合 IT 服务)｜待人工核验｜已上市(A股 600718)｜老牌软件与 IT 服务商，医疗、汽车、智慧城市 AI 交付。｜详情 company/cn-042.html｜官网 https://neusoft.com
+- 东华软件(北京,金融医疗 IT)｜待人工核验｜已上市(A股 002065)｜行业应用软件与集成商，金融医疗 AI 应用。｜详情 company/cn-043.html｜官网 https://dhisoft.com.cn
+- 华胜天成(北京,IT 服务与算力)｜官网已验证｜已上市(A股 600410)｜IT 服务与云计算厂商，信创与 AI 算力服务。｜详情 company/cn-044.html｜官网 https://www.teamsun.com.cn
+- 博彦科技(北京,软件外包)｜官网已验证｜已上市(A股 002649)｜全球 IT 服务商，大模型应用与数据智能服务。｜详情 company/cn-045.html｜官网 https://beyondsoft.com
+- 京北方(北京,银行 IT)｜域名待核实｜已上市(A股 002987)｜银行 IT 服务商，数字人民币与 AI 应用交付。｜详情 company/cn-046.html｜官网 https://jbf.com.cn
+- 法本信息(深圳,软件外包)｜官网已验证｜已上市(A股 300925)｜软件技术服务商，金融互联网客户的大模型应用开发。｜详情 company/cn-047.html｜官网 https://fabig.com
+- 宇信科技(北京,银行 IT)｜待人工核验｜已上市(A股 300674)｜银行 IT 头部厂商，信贷、监管大模型应用交付。｜详情 company/cn-051.html｜官网 https://yusys.com
+- 长亮科技(深圳,银行 IT)｜官网已验证｜已上市(A股 300348)｜银行核心系统厂商，出海+金融大模型交付。｜详情 company/cn-052.html｜官网 https://sunline.cn
+- 广电运通(广州,金融科技装备)｜待人工核验｜已上市(A股 002152)｜金融科技与城市智能，算力与数据要素运营。｜详情 company/cn-053.html｜官网 https://grgbanking.com
+- 万达信息(上海,政务与医疗信息化)｜官网已验证｜已上市(A股 300168)｜政务与医疗信息化服务商，中国人寿旗下。｜详情 company/cn-054.html｜官网 https://www.wondersgroup.com
+- 卫宁健康(上海,医疗信息化)｜官网已验证｜已上市(A股 300253)｜医疗信息化龙头，WiNGPT 医疗大模型交付。｜详情 company/cn-055.html｜官网 https://www.winning.com.cn
+- 创业慧康(杭州,医疗信息化)｜待人工核验｜已上市(A股 300451)｜医疗与政务信息化，公共卫生 AI 交付。｜详情 company/cn-056.html｜官网 https://b-soft.com.cn
+- 云赛智联(上海,国资云)｜待人工核验｜已上市(A股 600602)｜上海国资云与数字化服务商，智算中心运营。｜详情 company/cn-059.html｜官网 https://sesc.com.cn
+- 神州泰岳(北京,电信 IT)｜待人工核验｜已上市(A股 300002)｜运营商 IT 与 NLP 厂商，语义大模型交付。｜详情 company/cn-060.html｜官网 https://ulapower.com
+- 用友网络(北京,ERP)｜官网已验证｜已上市(A股 600588)｜ERP 龙头转型 YonGPT 企业服务大模型。｜详情 company/cn-063.html｜官网 https://yonyou.com
+- 金蝶国际(深圳,ERP)｜官网已验证｜已上市(HKEX 0268)｜ERP 云转型标杆，苍穹 GPT 企业大模型。｜详情 company/cn-064.html｜官网 https://kingdee.com
+- 泛微网络(上海,OA 协同)｜官网已验证｜已上市(A股 603039)｜OA 协同办公龙头，小 e 大模型嵌入组织流程。｜详情 company/cn-065.html｜官网 https://weaver.com.cn
+- 石化盈科(北京,能源化工数字化)｜官网已验证｜阶段未披露｜中国石化旗下，能源化工数字化与 ProMACE 平台。｜详情 company/cn-068.html｜官网 http://www.pcitc.com
+- 端点科技(杭州,企业软件)｜官网已验证｜阶段未披露｜新商业软件提供商，企业级软件全链路交付。｜详情 company/cn-074.html｜官网 https://terminus.io
+- 致远互联(北京,OA 协同)｜官网已验证｜已上市(A股科创板 688369)｜协同管理软件厂商，COP + AI 助手交付。｜详情 company/cn-080.html｜官网 https://www.seeyon.com
+- 蓝凌软件(深圳,OA 与知识管理)｜官网已验证｜阶段未披露｜OA/知识管理厂商，蓝凌大模型知识助手。｜详情 company/cn-081.html｜官网 https://landray.com.cn
+- 航天信息(北京,财税数字化)｜官网已验证｜已上市(A股 600271)｜航天科工旗下，财税数字化与信创交付。｜详情 company/cn-082.html｜官网 https://www.aisino.com
+- 亚信科技(北京,电信 IT)｜官网已验证｜已上市(HKEX 01675)｜电信 IT 服务龙头，AISWare + 大模型升维。｜详情 company/cn-091.html｜官网 https://www.asiainfo.com
+- 鼎捷数智(上海,制造业 ERP)｜官网已验证｜已上市(A股 300378)｜制造业 ERP/工业软件厂商，IndepthAI 智能体交付。｜详情 company/cn-092.html｜官网 https://digiwin.com
+- 信雅达(杭州,金融 IT)｜待人工核验｜已上市(A股 600571)｜金融 IT 老牌厂商，猛禽大模型智能体平台。｜详情 company/cn-096.html｜官网 https://sunyard.com
+- 彩讯股份(深圳,企业协同与邮箱)｜官网已验证｜已上市(A股 300634)｜邮箱与协同系统厂商，RichAIBox 企业智能体。｜详情 company/cn-097.html｜官网 https://www.richinfo.cn
+
+## 大模型厂部署(7 家)
+- 智谱(北京,大模型)｜官网已验证｜独角兽｜GLM 大模型厂商，自建行业交付团队服务 ToB/ToG，'大模型厂下场做部署'的中国样本。｜详情 company/cn-025.html｜官网 https://zhipuai.cn
+- 商汤科技(上海,大模型与大装置)｜官网已验证｜已上市(HKEX 0020)｜大装置+大模型（日日新），自建交付团队服务城市、制造、医疗。｜详情 company/cn-048.html｜官网 https://sensetime.com
+- 火山引擎(北京,云与大模型)｜官网已验证｜阶段未披露｜字节跳动云与大模型厂（豆包），自建交付团队服务企业。｜详情 company/cn-069.html｜官网 https://volcengine.com
+- 百度智能云(北京,云与大模型)｜官网已验证｜阶段未披露｜文心大模型 + 千帆平台，行业解决方案交付队伍庞大。｜详情 company/cn-070.html｜官网 https://bce.baidu.com
+- 阿里云(杭州,云与大模型)｜官网已验证｜阶段未披露｜通义大模型 + 百炼平台，头部云厂商的行业交付体系。｜详情 company/cn-071.html｜官网 https://aliyun.com
+- 腾讯云(深圳,云与大模型)｜官网已验证｜阶段未披露｜混元大模型 + 行业解决方案，产业互联网交付。｜详情 company/cn-072.html｜官网 https://cloud.tencent.com
+- 华为云(深圳,云与大模型)｜官网已验证｜阶段未披露｜盘古大模型 + 昇腾算力，政企交付体系最重。｜详情 company/cn-073.html｜官网 https://www.huaweicloud.com
+
+## 边界案例(5 家)
+- 心识宇宙(杭州,个人 AI)｜官网已验证｜阶段未披露｜Me.bot 个人 AI 助理——C 端自服务产品，按收录标准第 2 条属边界案例。｜详情 company/cn-026.html｜官网 https://mindverse.ai
+- 影刀RPA(杭州,RPA/数字员工)｜官网已验证｜阶段未披露｜RPA+Agent 厂商，'影刀 AI Power'数字员工，电商客户密集。｜详情 company/cn-084.html｜官网 https://yingdao.com
+- 中大咨询(广州,综合 AI 服务)｜官网已验证｜阶段未披露｜中国管理咨询机构 50 大，'AI+咨询+培训'整体解决方案。｜详情 company/cn-108.html｜官网 https://mpgroup.cn
+- 君智咨询(上海,综合 AI 服务)｜官网已验证｜阶段未披露｜本土战略咨询公司，200 余名战略顾问，推进'战略+AI'数智化。｜详情 company/cn-109.html｜官网 https://kmind.com.cn
+- 知呱呱(北京,知识产权 SaaS)｜官网已验证｜阶段未披露｜知识产权 SaaS 平台，AI 专利撰写与检索工具——自助产品为主，边界案例。｜详情 company/cn-113.html｜官网 http://www.zhiguagua.com

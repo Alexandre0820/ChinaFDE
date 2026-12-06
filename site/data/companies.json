@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "cn-001",
+  "name": "明略科技",
+  "website": "https://mininglamp.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "营销与营运智能体",
+  "oneLiner": "企业级数据智能与 Agentic AI 服务商，深耕营销与营运场景，2025 年末登陆港交所。",
+  "description": "围绕营销与营运场景输出企业级智能体应用与数据中台，深耕企业服务多年；据公开报道其智能体业务 2024 年起创收，2025 年末在港交所上市，2025H1 毛利率约 55.9%。",
+  "stage": "已上市(HKEX)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备15016868号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://mininglamp.com"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://xueqiu.com/2055266173/395009391"
+   }
+  ]
+ },
+ {
+  "id": "cn-002",
+  "name": "中科闻歌",
+  "website": "https://wenge.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "政务与媒体智能",
+  "oneLiner": "人工智能技术服务商：面向媒体、政务、安全输出大数据与认知智能解决方案。",
+  "description": "中科院系背景，以'雅意'大模型与数据中台产品面向媒体融合、政务、安全行业，以项目制与平台交付为主。",
+  "stage": "",
+  "note": "京ICP备15050849号",
+  "siteStatus": "ok",
+  "icp": "京ICP备15050849号-1",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://wenge.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-003",
+  "name": "达观数据",
+  "website": "https://datagrand.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "文档智能",
+  "oneLiner": "文档智能服务商，以 NLP+RPA 为金融、政务客户做文档审核与知识管理。",
+  "description": "文档智能头部厂商，'曹植'大模型结合 OCR/NLP，为金融、政务、制造客户提供文档审核、知识管理与智能填报系统，项目制交付。",
+  "stage": "",
+  "note": "沪ICP备15028292号",
+  "siteStatus": "ok",
+  "icp": "沪ICP备15028292号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://datagrand.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-004",
+  "name": "竹间智能",
+  "website": "https://emotibot.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "对话式 AI",
+  "oneLiner": "NLP 与多模态情感计算，企业级对话式 AI 与认知应用。",
+  "description": "以 NLP 与多模态情感计算起家，为金融、零售、制造客户构建对话式 AI 与认知决策应用。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://emotibot.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-005",
+  "name": "追一科技",
+  "website": "https://zhuiyi.ai",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "数字员工与客服",
+  "oneLiner": "企业级大模型与数字员工提供商，主打客服、营销、运营场景。",
+  "description": "企业级大模型服务与数字员工提供商，金融行业客户密集，提供平台+交付双模式。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备16046705号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://zhuiyi.ai"
+   }
+  ]
+ },
+ {
+  "id": "cn-006",
+  "name": "循环智能",
+  "website": "https://rcrai.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "会话智能",
+  "oneLiner": "企业级大模型应用与会话智能方案商，深耕销售与服务场景的人效提升。",
+  "description": "会话智能服务商，分析销售与服务沟通以提升人效与转化；据公开报道亦是月之暗面创始人杨植麟连续创业的前一站。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备17003383号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://rcrai.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-007",
+  "name": "实在智能",
+  "website": "https://aiare.ai",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "RPA/数字员工",
+  "oneLiner": "RPA+Agent 厂商，'TARS' 大模型驱动的数字员工。",
+  "description": "RPA+Agent 厂商，主打'TARS'大模型驱动的数字员工与智能体平台，覆盖电商、金融等场景。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://aiare.ai"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-008",
+  "name": "来也科技",
+  "website": "https://laiye.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "RPA/数字员工",
+  "oneLiner": "RPA + 对话式 AI 平台（来也 UiBot），为政企客户构建数字化劳动力。",
+  "description": "RPA 平台厂商（UiBot），并购扩展对话式 AI 后，为政企客户提供'数字化劳动力'整体方案。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备12005413号-3",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://laiye.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-009",
+  "name": "澜舟科技",
+  "website": "https://langboat.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "金融大模型",
+  "oneLiner": "孟子大模型厂商，聚焦金融等领域的企业级智能体与可信 AI；周明（前 MSRA 副院长）2021 年创办。",
+  "description": "周明博士（前微软亚洲研究院副院长、ACL 主席）2021 年创办，创新工场孵化；'孟子'轻量化大模型聚焦金融场景，成立不到两年完成多轮融资并获千万级订单。",
+  "stage": "Pre-A+，累计数亿元",
+  "note": "创始人背景/融资已验证",
+  "siteStatus": "ok",
+  "icp": "京ICP备 2021021087号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://langboat.com"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://www.langboat.com/about/news/2023031401"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://finance.sina.com.cn/stock/vcpe/rzdt/2023-03-14/doc-imykveix6482212.shtml"
+   }
+  ]
+ },
+ {
+  "id": "cn-010",
+  "name": "壹沓科技",
+  "website": "https://yiqitech.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "供应链数字员工",
+  "oneLiner": "数字机器人 + 供应链大模型，物流与外贸场景。",
+  "description": "聚焦供应链与外贸场景的数字机器人（RPA+大模型），提供'数字员工'服务。",
+  "stage": "",
+  "note": "域名返回异常内容，官网待确认",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://yiqitech.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-011",
+  "name": "澜码科技",
+  "website": "https://lanmatech.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "企业 Agent 平台",
+  "oneLiner": "企业级 Agent 平台（AskX），打造'专家数字员工'。",
+  "description": "企业级 Agent 平台厂商，AskX 平台面向企业构建'专家数字员工'，RPA 行业背景团队。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://lanmatech.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-012",
+  "name": "九章云极",
+  "website": "https://datacanvas.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "AI 基础软件/MLOps",
+  "oneLiner": "DataCanvas AI 基础软件：数据科学平台与 MLOps，含交付服务。",
+  "description": "AI 基础软件厂商，DataCanvas 平台覆盖数据科学、MLOps 与大模型工具链，项目交付占比高。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备13015186号-2",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://datacanvas.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-013",
+  "name": "星环科技",
+  "website": "https://transwarp.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "数据平台与向量数据库",
+  "oneLiner": "大数据基础平台厂商（Transwarp），向量数据库与大模型工具链，含行业交付。",
+  "description": "国产大数据基础平台头部厂商，分布式数据库+向量检索+大模型开发工具链，科创板上市，带行业交付团队。",
+  "stage": "已上市(A股科创板 688031)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备13042669号-2",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://transwarp.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-014",
+  "name": "神策数据",
+  "website": "https://sensorsdata.cn",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "用户行为分析",
+  "oneLiner": "用户行为分析平台 + 数据建设服务。",
+  "description": "用户行为分析（Sensors Analytics）头部厂商，向客户提供建模咨询与数据体系搭建的配套服务。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://sensorsdata.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-015",
+  "name": "数之联",
+  "website": "https://shuzhilian.com",
+  "city": "成都",
+  "lng": 104.0668,
+  "lat": 30.5728,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "工业视觉",
+  "oneLiner": "工业大数据与 AI，面板/半导体质检场景。",
+  "description": "电子科大背景，工业质检与泛半导体 AI 检测，提供视觉检测软硬件的完整交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://shuzhilian.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-016",
+  "name": "第四范式",
+  "website": "https://4paradigm.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "AI 平台",
+  "oneLiner": "AI 平台 + 行业大模型交付（先知平台）；2025.3–9 公开可查大订单 47 个。",
+  "description": "'先知'AI 平台 + 行业大模型（式说）双轮，平台+交付模式；港交所上市，2024 年营收 52.6 亿元，2025 年 3–9 月公开可查大订单 47 个，另有单笔近 10 亿元订单。",
+  "stage": "已上市(HKEX)",
+  "note": "融资/订单已验证",
+  "siteStatus": "ok",
+  "icp": "京ICP备16062885号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://4paradigm.com"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://xueqiu.com/4329405163/354206466"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://xueqiu.com/2055266173/395009391"
+   }
+  ]
+ },
+ {
+  "id": "cn-017",
+  "name": "思谋科技",
+  "website": "https://smartmore.com",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "工业视觉",
+  "oneLiner": "智能制造视觉平台 + 交付，AI 质检出海（港深双总部）。",
+  "description": "港科大贾佳亚团队创立，SMore 智能制造视觉平台，AI 质检设备+软件完整交付，出海活跃。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备2021046903号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://smartmore.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-018",
+  "name": "创新奇智",
+  "website": "https://ainnovation.com",
+  "city": "青岛",
+  "lng": 120.3826,
+  "lat": 36.0671,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "工业视觉",
+  "oneLiner": "工业 AI 平台 MachineVision Pro，面向制造与金融的场景化 AI 交付。",
+  "description": "创新工场孵化的工业 AI 公司，MachineVision Pro 等产品面向制造、金融场景交付，港股上市，是该赛道交付模式的代表公司。",
+  "stage": "已上市(HKEX 2121)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "鲁ICP备2023041277号-1",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://ainnovation.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-019",
+  "name": "软通动力",
+  "website": "https://isoftstone.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "综合 IT 服务",
+  "oneLiner": "IT 服务商 AI 转型代表：软件与智能服务，深度绑定华为生态。",
+  "description": "软件与信息技术服务巨头，并购同方计算机后布局软硬件一体，AI 服务深度绑定华为昇腾生态，交付网络覆盖全国。",
+  "stage": "已上市(A股 301236)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备11019727号-2",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://isoftstone.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-020",
+  "name": "神州数码",
+  "website": "https://www.digitalchina.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "云与分销",
+  "oneLiner": "云与数字化服务商：MaaS、AI 基础设施分销 + 行业交付。",
+  "description": "头部 IT 分销与云服务商，向 MaaS（模型即服务）与 AI 基础设施延伸，与主流大模型厂共建行业交付。",
+  "stage": "已上市(A股 000034)",
+  "note": "官网 JS 渲染，待复核",
+  "siteStatus": "ok",
+  "icp": "京ICP备05051615号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.digitalchina.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-021",
+  "name": "中软国际",
+  "website": "https://www.chinasofti.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "综合 IT 服务",
+  "oneLiner": "全栈全场景 AI 产品和服务提供商，解放号 + 鸿蒙生态交付。",
+  "description": "IT 服务头部厂商，'解放号'平台与鸿蒙生态深度绑定，自称全栈全场景 AI 产品和服务提供商，大规模交付队伍。",
+  "stage": "已上市(HKEX 0354)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备05028939号-3",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.chinasofti.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-022",
+  "name": "汉得信息",
+  "website": "https://hand-china.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "ERP 实施",
+  "oneLiner": "企业数字化咨询与实施，从 ERP 走向 AI 智能化改造。",
+  "description": "老牌 ERP 实施商转型企业 AI：智能制造、数字营销与 AI 智能化改造实施服务。",
+  "stage": "已上市(A股 300170)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备14039535号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://hand-china.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-023",
+  "name": "赛意信息",
+  "website": "https://chinasie.com",
+  "city": "广州",
+  "lng": 113.2644,
+  "lat": 23.1291,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "泛 ERP 实施",
+  "oneLiner": "泛 ERP + 工业软件厂商的企业 AI 应用实施。",
+  "description": "泛 ERP 与工业软件厂商，面向制造企业提供 AI 应用实施（善谋等大模型产品线）。",
+  "stage": "已上市(A股 300687)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://chinasie.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-024",
+  "name": "能科科技",
+  "website": "https://nkkj.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "智能制造",
+  "oneLiner": "智能制造与数字孪生，高端制造/军工 AI 交付。",
+  "description": "智能制造与数字孪生服务商，聚焦高端装备/军工场景的 AI 工业软件交付。",
+  "stage": "已上市(A股 603859)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://nkkj.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-025",
+  "name": "智谱",
+  "website": "https://zhipuai.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "大模型",
+  "oneLiner": "GLM 大模型厂商，自建行业交付团队服务 ToB/ToG，'大模型厂下场做部署'的中国样本。",
+  "description": "GLM 系列大模型厂商，面向 ToB/ToG 自建行业交付团队，多轮巨额融资的独角兽；对应'大模型厂下场做部署'类目。；2026 年起大规模招聘 FDE（前沿部署工程师）岗位——官方报道确认的 FDE 交付团队建设方",
+  "stage": "独角兽",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备20011824号-24",
+  "caictCert": true,
+  "fdeHiring": true,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://zhipuai.cn"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-026",
+  "name": "心识宇宙",
+  "website": "https://mindverse.ai",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "edge",
+  "sectorName": "边界案例",
+  "subVertical": "个人 AI",
+  "oneLiner": "Me.bot 个人 AI 助理——C 端自服务产品，按收录标准第 2 条属边界案例。",
+  "description": "打造 Me.bot 个人 AI 助理，C 端自服务产品；按收录标准第 2 条（卖自助软件许可不算部署商）属边界案例，保留用于测试标准边界。",
+  "stage": "",
+  "note": "ICP 在浙江，总部北京",
+  "siteStatus": "ok",
+  "icp": "浙ICP备2024125409号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://mindverse.ai"
+   }
+  ]
+ },
+ {
+  "id": "cn-027",
+  "name": "云徙科技",
+  "website": "https://dtyunxi.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "消费与汽车数字中台",
+  "oneLiner": "消费与汽车行业数字中台厂商，阿里云生态核心伙伴。",
+  "description": "数字中台头部厂商，面向消费、汽车行业提供业务与数据中台，正转向大模型+中台组合交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备2022086509号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://dtyunxi.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-028",
+  "name": "百融云创",
+  "website": "https://brongtail.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "金融风控 AI",
+  "oneLiner": "金融行业 AI 与风控云服务商，服务银行信贷全流程。",
+  "description": "AI 驱动的金融云服务商，为银行提供信贷风控、营销与运营大模型应用，港股上市。",
+  "stage": "已上市(HKEX 6608)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://brongtail.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-029",
+  "name": "同盾科技",
+  "website": "https://tongdun.net",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "智能风控",
+  "oneLiner": "智能风控与分析决策服务商，金融、政企风控大模型应用。",
+  "description": "智能分析决策厂商，以风控大脑服务金融与政企，向大模型风控应用延伸。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "浙ICP备2026044193号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://tongdun.net"
+   }
+  ]
+ },
+ {
+  "id": "cn-030",
+  "name": "云从科技",
+  "website": "https://cloudwalk.com",
+  "city": "广州",
+  "lng": 113.2644,
+  "lat": 23.1291,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "人机协同操作系统",
+  "oneLiner": "人机协同操作系统厂商，从计算机视觉延伸到行业大模型与智算交付。",
+  "description": "广州'AI 三杰'之一，从人脸识别延伸到人机协同操作系统与行业大模型，参与智算中心建设与交付。",
+  "stage": "已上市(A股科创板 688327)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备15087156号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://cloudwalk.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-031",
+  "name": "云知声",
+  "website": "https://unisound.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "医疗与物联大模型",
+  "oneLiner": "全栈 AGI 技术厂商，山海大模型在医疗、物联场景落地。",
+  "description": "以语音技术起家，山海大模型面向医疗、物联网场景交付，港股上市。",
+  "stage": "已上市(HKEX 9678)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备12032250号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://unisound.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-032",
+  "name": "格灵深瞳",
+  "website": "https://deepglint.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "计算机视觉",
+  "oneLiner": "计算机视觉厂商，银行安防、体育教育场景 AI 交付。",
+  "description": "计算机视觉厂商，银行安防、体育教育等场景的软硬一体化 AI 交付，科创板上市。",
+  "stage": "已上市(A股科创板 688207)",
+  "note": "官网现指向 Glint AI Studio 产品站",
+  "siteStatus": "ok",
+  "icp": "京ICP备14024496号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://deepglint.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-033",
+  "name": "深兰科技",
+  "website": "https://deepblue.ai",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "自动驾驶与工业 AI",
+  "oneLiner": "自动驾驶与工业智能化服务商，熊猫智能公交等交付案例。",
+  "description": "AI 产品与服务商，自动驾驶公交、工业智能化与医疗场景交付，中科院背景。",
+  "stage": "",
+  "note": "deepblue.ai 域名正在挂牌出售（扫描发现），官网待确认",
+  "siteStatus": "spam_domain",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://deepblue.ai"
+   }
+  ]
+ },
+ {
+  "id": "cn-034",
+  "name": "澎思科技",
+  "website": "https://pensees.ai",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "安防视觉",
+  "oneLiner": "AI 视觉与边缘计算，安防行业交付。",
+  "description": "计算机视觉与边缘计算厂商，面向公共安全与城市治理的软硬一体交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://pensees.ai"
+   }
+  ]
+ },
+ {
+  "id": "cn-035",
+  "name": "特斯联",
+  "website": "https://terminus.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "AIoT 智慧城市",
+  "oneLiner": "AIoT 智慧城市服务商，泰坦智能计算平台。",
+  "description": "光大控股背景的 AIoT 厂商，泰坦平台服务智慧园区与城市治理，交付型业务为主。",
+  "stage": "",
+  "note": "terminus.com.cn 显示域名售卖、terminus.io 实为端点科技，正确域名待核实",
+  "siteStatus": "domain_check",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://terminus.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-036",
+  "name": "深演智能",
+  "website": "https://www.deepzero.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "AI 营销决策",
+  "oneLiner": "AI 营销决策服务商，服务品牌广告主。",
+  "description": "AI 营销厂商，'福尔摩斯'决策平台服务品牌广告主的投放与 CRM 智能化。",
+  "stage": "已上市(A股创业板 300882)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP证100121号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.deepzero.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-037",
+  "name": "数梦工场",
+  "website": "https://dtdream.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "政务数据中台",
+  "oneLiner": "政务数据中台与城市大脑交付厂商。",
+  "description": "数字政府与城市大脑头部交付商，阿里云生态背景，服务多省市政务数据体系。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://dtdream.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-038",
+  "name": "城云科技",
+  "website": "https://citycloud.com.cn",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "城市大数据",
+  "oneLiner": "城市大数据与政务 AI 服务商。",
+  "description": "城市大数据运营商，面向政务与产业提供数据智能平台与运营服务。",
+  "stage": "",
+  "note": "citycloud.com.cn 返回 404，正确域名待核实",
+  "siteStatus": "domain_check",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://citycloud.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-039",
+  "name": "每日互动",
+  "website": "https://getui.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "数据智能",
+  "oneLiner": "数据智能服务商（个推），消息推送起家转向数据中台与 AI 应用。",
+  "description": "以'个推'消息推送起家，转型数据智能服务，为政务与商业客户做数据中台与 AI 应用。",
+  "stage": "已上市(A股 300766)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "浙ICP备14019898号-2",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://getui.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-040",
+  "name": "神州信息",
+  "website": "https://dcnchina.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "金融科技",
+  "oneLiner": "金融科技与农业大数据服务商，神州数码系。",
+  "description": "金融科技头部厂商，银行核心系统与场景金融 AI 交付，农业大数据单冠军。",
+  "stage": "已上市(A股 000555)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://dcnchina.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-041",
+  "name": "太极股份",
+  "website": "https://taiji.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "政务信创",
+  "oneLiner": "中电科旗下政企数字化服务龙头，政务云与信创交付。",
+  "description": "中国电子科技集团旗下，政务信息化与信创龙头，政务云、公文大模型交付。",
+  "stage": "已上市(A股 002368)",
+  "note": "taiji.cn 为占位页，正确域名待核实",
+  "siteStatus": "domain_check",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://taiji.cn"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-042",
+  "name": "东软集团",
+  "website": "https://neusoft.com",
+  "city": "沈阳",
+  "lng": 123.4315,
+  "lat": 41.8057,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "综合 IT 服务",
+  "oneLiner": "老牌软件与 IT 服务商，医疗、汽车、智慧城市 AI 交付。",
+  "description": "中国第一家上市软件公司，医疗信息化、汽车智能化与智慧城市 AI 交付，沈阳/大连大规模交付基地。",
+  "stage": "已上市(A股 600718)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://neusoft.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-043",
+  "name": "东华软件",
+  "website": "https://dhisoft.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "金融医疗 IT",
+  "oneLiner": "行业应用软件与集成商，金融医疗 AI 应用。",
+  "description": "金融、医疗行业应用软件头部集成商，与华为等共建行业大模型应用。",
+  "stage": "已上市(A股 002065)",
+  "note": "",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://dhisoft.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-044",
+  "name": "华胜天成",
+  "website": "https://www.teamsun.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "IT 服务与算力",
+  "oneLiner": "IT 服务与云计算厂商，信创与 AI 算力服务。",
+  "description": "IT 综合服务商，信创集成与 AI 算力服务，跨云网融合交付。",
+  "stage": "已上市(A股 600410)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备14026093号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.teamsun.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-045",
+  "name": "博彦科技",
+  "website": "https://beyondsoft.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "软件外包",
+  "oneLiner": "全球 IT 服务商，大模型应用与数据智能服务。",
+  "description": "面向全球的 IT 服务商，为互联网、金融客户提供大模型应用开发与数据服务。",
+  "stage": "已上市(A股 002649)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://beyondsoft.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-046",
+  "name": "京北方",
+  "website": "https://jbf.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "银行 IT",
+  "oneLiner": "银行 IT 服务商，数字人民币与 AI 应用交付。",
+  "description": "银行 IT 外包与解决方案头部厂商，数字人民币、大模型应用交付，服务大型银行总行。",
+  "stage": "已上市(A股 002987)",
+  "note": "jbf.com.cn 正在出售域名（浏览器核验）",
+  "siteStatus": "domain_check",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://jbf.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-047",
+  "name": "法本信息",
+  "website": "https://fabig.com",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "软件外包",
+  "oneLiner": "软件技术服务商，金融互联网客户的大模型应用开发。",
+  "description": "软件技术服务商，为金融、互联网客户提供研发外包与大模型应用开发，深圳总部全国交付。",
+  "stage": "已上市(A股 300925)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://fabig.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-048",
+  "name": "商汤科技",
+  "website": "https://sensetime.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "大模型与大装置",
+  "oneLiner": "大装置+大模型（日日新），自建交付团队服务城市、制造、医疗。",
+  "description": "AI 大厂，SenseCore 大装置 + '日日新'大模型，自建行业交付团队服务智慧城市、制造、医疗，是'大模型厂下场做部署'的另一个样本。",
+  "stage": "已上市(HKEX 0020)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://sensetime.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-049",
+  "name": "拓尔思",
+  "website": "https://www.trs.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "NLP 与语义智能",
+  "oneLiner": "NLP 与大数据老牌厂商，媒体、政务、金融场景语义智能交付。",
+  "description": "中文 NLP 起家（TRS），向媒体、政务、金融输出大模型与语义智能应用，AIGC 交付活跃。",
+  "stage": "已上市(A股 300229)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备11022871号-7",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.trs.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-050",
+  "name": "东方国信",
+  "website": "https://www.bonc.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "运营商与工业大数据",
+  "oneLiner": "大数据平台厂商，运营商、工业场景数据智能交付。",
+  "description": "运营商 BI 起家，Cloudiip 工业互联网平台 + 大模型，电信与钢铁行业交付。",
+  "stage": "已上市(A股 300166)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备10030151号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.bonc.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-051",
+  "name": "宇信科技",
+  "website": "https://yusys.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "银行 IT",
+  "oneLiner": "银行 IT 头部厂商，信贷、监管大模型应用交付。",
+  "description": "银行 IT 解决方案头部厂商，与百度等合作落地信贷、监管大模型应用。",
+  "stage": "已上市(A股 300674)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://yusys.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-052",
+  "name": "长亮科技",
+  "website": "https://sunline.cn",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "银行 IT",
+  "oneLiner": "银行核心系统厂商，出海+金融大模型交付。",
+  "description": "银行核心系统龙头，海外扩张活跃，AI 风控与智能运营交付。",
+  "stage": "已上市(A股 300348)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备11064357号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://sunline.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-053",
+  "name": "广电运通",
+  "website": "https://grgbanking.com",
+  "city": "广州",
+  "lng": 113.2644,
+  "lat": 23.1291,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "金融科技装备",
+  "oneLiner": "金融科技与城市智能，算力与数据要素运营。",
+  "description": "ATM 龙头转型金融科技与城市智能，布局智算中心与数据要素运营。",
+  "stage": "已上市(A股 002152)",
+  "note": "",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://grgbanking.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-054",
+  "name": "万达信息",
+  "website": "https://www.wondersgroup.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "政务与医疗信息化",
+  "oneLiner": "政务与医疗信息化服务商，中国人寿旗下。",
+  "description": "政务、医疗健康信息化交付，中国人寿成为第一大股东后加码 AI 应用。",
+  "stage": "已上市(A股 300168)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.wondersgroup.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-055",
+  "name": "卫宁健康",
+  "website": "https://www.winning.com.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "医疗信息化",
+  "oneLiner": "医疗信息化龙头，WiNGPT 医疗大模型交付。",
+  "description": "医疗 IT 龙头，WiNGPT 医疗大模型 + 病历智能化在医院体系交付。",
+  "stage": "已上市(A股 300253)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备17048553号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.winning.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-056",
+  "name": "创业慧康",
+  "website": "https://b-soft.com.cn",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "医疗信息化",
+  "oneLiner": "医疗与政务信息化，公共卫生 AI 交付。",
+  "description": "医疗与公共卫生信息化厂商，AI 辅诊与档案智能化交付。",
+  "stage": "已上市(A股 300451)",
+  "note": "",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://b-soft.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-057",
+  "name": "优刻得",
+  "website": "https://ucloud.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "云与智算",
+  "oneLiner": "中立云厂商，智算与大模型解决方案。",
+  "description": "科创板首家云厂商，智算云与大模型私有化交付。",
+  "stage": "已上市(A股科创板 688158)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备12020087号-3",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://ucloud.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-058",
+  "name": "青云科技",
+  "website": "https://qingcloud.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "云与 AI 算力",
+  "oneLiner": "云厂商，AI 算力调度与大模型平台交付。",
+  "description": "QingCloud 云平台 + AI 智算调度，服务金融、能源客户的大模型基础设施。",
+  "stage": "已上市(A股科创板 688316)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备13019086号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://qingcloud.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-059",
+  "name": "云赛智联",
+  "website": "https://sesc.com.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "国资云",
+  "oneLiner": "上海国资云与数字化服务商，智算中心运营。",
+  "description": "上海国资背景，云服务、智算中心与政务数字化交付。",
+  "stage": "已上市(A股 600602)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://sesc.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-060",
+  "name": "神州泰岳",
+  "website": "https://ulapower.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "电信 IT",
+  "oneLiner": "运营商 IT 与 NLP 厂商，语义大模型交付。",
+  "description": "运营商 IT 服务商，泰岳大模型面向 semantic 场景与海外游戏业务并行。",
+  "stage": "已上市(A股 300002)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://ulapower.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-061",
+  "name": "中控技术",
+  "website": "https://www.supcon.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "工业软件/时序大模型",
+  "oneLiner": "工业 AI 领军，流程工业 TPT 时序大模型交付。",
+  "description": "流程工业自动化龙头，TPT 时序大模型 + 工业软件，化工石化客户 AI 交付。",
+  "stage": "已上市(A股科创板 688777)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "浙ICP备05002928号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.supcon.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-062",
+  "name": "宝信软件",
+  "website": "https://baosight.com.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "钢铁工业互联网",
+  "oneLiner": "钢铁信息化龙头，xIn3Plat 工业互联网与 IDC。",
+  "description": "宝武旗下，钢铁 MES/工业互联网平台龙头，IDC 与 AI 质检交付。",
+  "stage": "已上市(A股 600845)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://baosight.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-063",
+  "name": "用友网络",
+  "website": "https://yonyou.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "ERP",
+  "oneLiner": "ERP 龙头转型 YonGPT 企业服务大模型。",
+  "description": "企业软件龙头，YonGPT + 智能财务/供应链应用，大型央国企客户群。",
+  "stage": "已上市(A股 600588)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备05007539号-7",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://yonyou.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-064",
+  "name": "金蝶国际",
+  "website": "https://kingdee.com",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "ERP",
+  "oneLiner": "ERP 云转型标杆，苍穹 GPT 企业大模型。",
+  "description": "企业 SaaS 龙头，苍穹 GPT 面向财务与供应链场景，港股上市。",
+  "stage": "已上市(HKEX 0268)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备05041751号",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://kingdee.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-065",
+  "name": "泛微网络",
+  "website": "https://weaver.com.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "OA 协同",
+  "oneLiner": "OA 协同办公龙头，小 e 大模型嵌入组织流程。",
+  "description": "协同办公 OA 龙头，数字化组织流程 + AI 助手交付。",
+  "stage": "已上市(A股 603039)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://weaver.com.cn"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-066",
+  "name": "汉王科技",
+  "website": "http://www.hanwang.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "OCR 与文本识别",
+  "oneLiner": "老牌 AI 厂商，文本识别与行业大模型交付。",
+  "description": " OCR 与手写识别起家的老牌 AI 公司，天地大模型与司法、档案场景交付。",
+  "stage": "已上市(A股 002362)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备05039526号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "http://www.hanwang.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-067",
+  "name": "东方通",
+  "website": "https://tongtech.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "dataeng",
+  "sectorName": "数据与 AI 工程",
+  "subVertical": "中间件",
+  "oneLiner": "中间件龙头，信创与数据安全延伸 AI。",
+  "description": "TongTech 中间件龙头，信创市场头部，向数据智能与安全延伸。",
+  "stage": "已上市(A股 300379)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备14015050号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://tongtech.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-068",
+  "name": "石化盈科",
+  "website": "http://www.pcitc.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "能源化工数字化",
+  "oneLiner": "中国石化旗下，能源化工数字化与 ProMACE 平台。",
+  "description": "中国石化背景的能源化工数字化服务商，ProMACE 工业互联网平台 + AI 交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备05034128号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "http://www.pcitc.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-069",
+  "name": "火山引擎",
+  "website": "https://volcengine.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "云与大模型",
+  "oneLiner": "字节跳动云与大模型厂（豆包），自建交付团队服务企业。",
+  "description": "字节跳动旗下云与 AI 服务，豆包大模型家族 + 自建行业交付，是'大模型厂下场做部署'规模最大的中国样本之一。；2026 年起大规模招聘 FDE（前沿部署工程师）岗位——官方报道确认的 FDE 交付团队建设方",
+  "stage": "",
+  "note": "母公司字节跳动未上市；综合云厂商，AI 非唯一主业（边界标注）",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": true,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://volcengine.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-070",
+  "name": "百度智能云",
+  "website": "https://bce.baidu.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "云与大模型",
+  "oneLiner": "文心大模型 + 千帆平台，行业解决方案交付队伍庞大。",
+  "description": "文心大模型与千帆平台，金融、能源、政务行业交付团队规模行业最大之一。；2026 年起大规模招聘 FDE（前沿部署工程师）岗位——官方报道确认的 FDE 交付团队建设方",
+  "stage": "",
+  "note": "百度集团上市(BIDU/9888.HK)；综合云，边界标注",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": true,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://bce.baidu.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-071",
+  "name": "阿里云",
+  "website": "https://aliyun.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "云与大模型",
+  "oneLiner": "通义大模型 + 百炼平台，头部云厂商的行业交付体系。",
+  "description": "通义千问系列 + 百炼平台，政企行业交付体系完整；亚太云市场份额第一。；2026 年起大规模招聘 FDE（前沿部署工程师）岗位——官方报道确认的 FDE 交付团队建设方",
+  "stage": "",
+  "note": "阿里巴巴上市(BABA/9988.HK)；综合云，边界标注",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": true,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://aliyun.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-072",
+  "name": "腾讯云",
+  "website": "https://cloud.tencent.com",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "云与大模型",
+  "oneLiner": "混元大模型 + 行业解决方案，产业互联网交付。",
+  "description": "混元大模型 + 腾讯云行业方案，金融、政务、传媒交付体系庞大。；2026 年起大规模招聘 FDE（前沿部署工程师）岗位——官方报道确认的 FDE 交付团队建设方",
+  "stage": "",
+  "note": "腾讯上市(0700.HK)；综合云，边界标注",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": true,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://cloud.tencent.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-073",
+  "name": "华为云",
+  "website": "https://www.huaweicloud.com",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "lab",
+  "sectorName": "大模型厂部署",
+  "subVertical": "云与大模型",
+  "oneLiner": "盘古大模型 + 昇腾算力，政企交付体系最重。",
+  "description": "盘古大模型（矿山/气象/药物）+ 昇腾算力，政企交付体系最重，生态伙伴网络最大。",
+  "stage": "",
+  "note": "华为未上市；综合云，边界标注",
+  "siteStatus": "ok",
+  "icp": "黔ICP备20004760号-14",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.huaweicloud.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-074",
+  "name": "端点科技",
+  "website": "https://terminus.io",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "企业软件",
+  "oneLiner": "新商业软件提供商，企业级软件全链路交付。",
+  "description": "企业级 ERP/供应链软件交付商（terminus.io），扫描批次1时的'意外发现'，纳入正式收录。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "浙ICP备13004315号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://terminus.io"
+   }
+  ]
+ },
+ {
+  "id": "cn-075",
+  "name": "联影智能",
+  "website": "https://www.united-imaging.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "医疗影像 AI",
+  "oneLiner": "联影医疗旗下 AI，uAI 影像智能在数千家医院交付。",
+  "description": "医疗影像 AI 头部，uAI 平台随联影设备进入数千家医院，软硬件一体交付。",
+  "stage": "",
+  "note": "核验到的是集团官网（含联影智能业务），子公司独立官网待补",
+  "siteStatus": "ok",
+  "icp": "沪ICP备12012077号-2",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.united-imaging.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-076",
+  "name": "极飞科技",
+  "website": "https://xfarm.cn",
+  "city": "广州",
+  "lng": 113.2644,
+  "lat": 23.1291,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "农业科技",
+  "oneLiner": "农业无人机与机器人，农业 AI 精准作业交付。",
+  "description": "农业科技头部，无人机/机器人 + 农业数据智能，服务全球农场。",
+  "stage": "",
+  "note": "xfarm.cn 解析到无关站点'新农垦'，正确域名待核实",
+  "siteStatus": "domain_check",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://xfarm.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-077",
+  "name": "梅卡曼德",
+  "website": "https://mech-mind.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "机器人视觉",
+  "oneLiner": "工业 3D 视觉+机器人， Mech-GPT 与拆垛分拣交付。",
+  "description": "工业机器人 AI 头部，3D 视觉 + Mech-GPT，物流制造场景规模化交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://mech-mind.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-078",
+  "name": "数坤科技",
+  "website": "https://shukun.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "医疗影像 AI",
+  "oneLiner": "医疗 AI '数字人体'，影像筛查在院端交付。",
+  "description": "医疗 AI 头部，心肺 AI 筛查进入医院工作流，曾递表港交所。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备17055343号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://shukun.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-079",
+  "name": "弘玑 Cyclone",
+  "website": "https://www.cyclone-robotics.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "RPA/数字员工",
+  "oneLiner": "RPA 头部厂商，数字员工 + 大模型 Agent。",
+  "description": "RPA 头部厂商（Cyclone），数字员工平台 + 大模型 Agent，金融政务客户密集。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备17048819号-1",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.cyclone-robotics.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-080",
+  "name": "致远互联",
+  "website": "https://www.seeyon.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "OA 协同",
+  "oneLiner": "协同管理软件厂商，COP + AI 助手交付。",
+  "description": "协同管理（COP）厂商，政企组织流程 + AI 助手交付。",
+  "stage": "已上市(A股科创板 688369)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备05042718号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.seeyon.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-081",
+  "name": "蓝凌软件",
+  "website": "https://landray.com.cn",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "OA 与知识管理",
+  "oneLiner": "OA/知识管理厂商，蓝凌大模型知识助手。",
+  "description": "OA 与知识管理头部，知识大模型助手在央国企交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备09200185号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://landray.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-082",
+  "name": "航天信息",
+  "website": "https://www.aisino.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "财税数字化",
+  "oneLiner": "航天科工旗下，财税数字化与信创交付。",
+  "description": "航天科工旗下，金税工程起家，财税数字化与信创 AI 交付。",
+  "stage": "已上市(A股 600271)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP证040008号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.aisino.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-083",
+  "name": "硅基智能",
+  "website": "https://guiji.ai",
+  "city": "南京",
+  "lng": 118.7969,
+  "lat": 32.0603,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "数字人",
+  "oneLiner": "数字人厂商，大模型数字员工在金融政务交付。",
+  "description": "数字人头部厂商，大模型数字员工服务银行、政务直播与客服场景。",
+  "stage": "",
+  "note": "guiji.ai 返回 404，正确域名待核实",
+  "siteStatus": "domain_check",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://guiji.ai"
+   }
+  ]
+ },
+ {
+  "id": "cn-084",
+  "name": "影刀RPA",
+  "website": "https://yingdao.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "edge",
+  "sectorName": "边界案例",
+  "subVertical": "RPA/数字员工",
+  "oneLiner": "RPA+Agent 厂商，'影刀 AI Power'数字员工，电商客户密集。",
+  "description": "杭州影刀，电商与零售 RPA 头部，AI Power 智能体平台面向业务人员交付数字员工。；产品策略上主动选择'引导客户自助搭建'而非交钥匙交付。",
+  "stage": "",
+  "note": "标准②复查（2026-11）：购买页写明'可提供实施服务，但建议企业自助解决'，标杆案例模式为赋能客户自建团队——产品策略主动选择自助而非派驻交付，按边界案例收录",
+  "siteStatus": "ok",
+  "icp": "浙ICP备19047732号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://yingdao.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-085",
+  "name": "轻流",
+  "website": "https://qingflow.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "无代码+Agent",
+  "oneLiner": "无代码平台 + 轻翼 AI 智能体，流程数字化交付。",
+  "description": "无代码流程平台头部，轻翼 AI 智能体嵌入企业流程，中小客户交付活跃。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://qingflow.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-086",
+  "name": "集简云",
+  "website": "https://jijyun.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "集成自动化",
+  "oneLiner": "集成平台 + 语聚 AI 智能体，连接千款 SaaS。",
+  "description": "数据集成与自动化平台，语聚 AI 让企业用自然语言连接软件系统。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://jijyun.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-087",
+  "name": "语灵 Dify",
+  "website": "https://dify.ai",
+  "city": "苏州",
+  "lng": 120.5853,
+  "lat": 31.2989,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "开发者平台",
+  "oneLiner": "开源 LLM 应用开发平台 Dify 背后公司，企业版含交付。",
+  "description": "全球知名开源 Agent 开发平台（苏州语灵/LangGenius），企业私有化部署与定制交付；开源自助模式使其处于收录标准边界。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://dify.ai"
+   }
+  ]
+ },
+ {
+  "id": "cn-088",
+  "name": "天壤科技",
+  "website": "https://tianrang.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "Agent 基础设施",
+  "oneLiner": "Agent 基础设施厂商，'天壤小白'智能体平台。",
+  "description": "上海 AI 老兵团队，从强化学习转向 Agent 平台与行业智能体交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备16033007号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://tianrang.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-089",
+  "name": "斑头雁智能",
+  "website": "https://betteryeah.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "企业 Agent 平台",
+  "oneLiner": "BetterYeah AI 智能体平台，小而美的企业 Agent 交付商。",
+  "description": "企业级 AI Agent 构建平台，面向中型企业交付智能体应用，典型 FDE 风格小企业。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://betteryeah.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-090",
+  "name": "极简未来",
+  "website": "https://linkai.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "Agent 开发平台",
+  "oneLiner": "LinkAI 一站式智能体开发平台，个人与企业开发者生态。",
+  "description": "轻量级 Agent 平台（LinkAI），服务中小商家与开发者的智能体搭建与交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://linkai.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-091",
+  "name": "亚信科技",
+  "website": "https://www.asiainfo.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "电信 IT",
+  "oneLiner": "电信 IT 服务龙头，AISWare + 大模型升维。",
+  "description": "电信行业 IT 服务龙头（亚信），向运营商与政企输出 AI 智能体与数智化交付。",
+  "stage": "已上市(HKEX 01675)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备11005544号-28",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.asiainfo.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-092",
+  "name": "鼎捷数智",
+  "website": "https://digiwin.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "制造业 ERP",
+  "oneLiner": "制造业 ERP/工业软件厂商，IndepthAI 智能体交付。",
+  "description": "制造业数字化头部（台资背景），鼎捷雅典娜 + IndepthAI 面向智能制造交付。",
+  "stage": "已上市(A股 300378)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "沪ICP备10010150号-6",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://digiwin.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-093",
+  "name": "科大讯飞",
+  "website": "https://iflytek.com",
+  "city": "合肥",
+  "lng": 117.2857,
+  "lat": 31.8639,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "语音与行业大模型",
+  "oneLiner": "星火大模型厂商，教育/医疗/汽车行业交付体系庞大。",
+  "description": "AI 平台型龙头，星火大模型 + 行业智能体（汽车、教育、医疗）大规模交付；对应'平台+自有工程师交付'类目。",
+  "stage": "已上市(A股 002230)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://iflytek.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-094",
+  "name": "海尔卡奥斯",
+  "website": "https://cosmoplat.com",
+  "city": "青岛",
+  "lng": 120.3826,
+  "lat": 36.0671,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "工业互联网",
+  "oneLiner": "COSMOPlat 工业互联网平台，卡奥斯大模型交付。",
+  "description": "海尔旗下工业互联网平台，卡奥斯大模型服务千行百业数字化改造。",
+  "stage": "",
+  "note": "集团海尔未整体上市",
+  "siteStatus": "ok",
+  "icp": "鲁ICP备2021010660号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://cosmoplat.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-095",
+  "name": "格创东智",
+  "website": "https://getech.cn",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "工业互联网",
+  "oneLiner": "TCL 旗下工业智能，章鱼智脑半导体交付。",
+  "description": "TCL 实业旗下工业互联网公司，半导体与制造业 AI 平台交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备19138949号; 鄂ICP备2025151679号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://getech.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-096",
+  "name": "信雅达",
+  "website": "https://sunyard.com",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "金融 IT",
+  "oneLiner": "金融 IT 老牌厂商，猛禽大模型智能体平台。",
+  "description": "金融科技老牌厂商，支付与银行 IT + 猛禽大模型智能体。",
+  "stage": "已上市(A股 600571)",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://sunyard.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-097",
+  "name": "彩讯股份",
+  "website": "https://www.richinfo.cn",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "itsv",
+  "sectorName": "IT 服务商 AI 转型",
+  "subVertical": "企业协同与邮箱",
+  "oneLiner": "邮箱与协同系统厂商，RichAIBox 企业智能体。",
+  "description": "运营商与金融邮箱系统头部，RichAIBox 智能体中台交付。",
+  "stage": "已上市(A股 300634)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备15050890号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.richinfo.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-098",
+  "name": "开普云",
+  "website": "http://www.kaipuyun.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "政务智能体",
+  "oneLiner": "政务内容与监测平台，开悟智能体中台交付。",
+  "description": "政务网站监测头部，开悟智能体中台服务各级政府数字化。",
+  "stage": "已上市(A股科创板 688228)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备09112131号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "http://www.kaipuyun.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-099",
+  "name": "数商云",
+  "website": "https://shushangyun.com",
+  "city": "广州",
+  "lng": 113.2644,
+  "lat": 23.1291,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "电商数字化",
+  "oneLiner": "电商数字化咨询服务商，供应链大模型应用交付。",
+  "description": "电商数字化咨询与实施服务商，面向品牌企业交付供应链智能体。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "粤ICP备13044797号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://shushangyun.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-100",
+  "name": "容智信息",
+  "website": "https://irongz.com",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "RPA/数字员工",
+  "oneLiner": "Hyper Agent 数字员工，RPA+大模型交付。",
+  "description": "RPA/数字员工厂商，Hyper Agent 面向财务、运营场景交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://irongz.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-101",
+  "name": "金智维",
+  "website": "https://kinginsun.com",
+  "city": "珠海",
+  "lng": 113.5767,
+  "lat": 22.2707,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "金融 RPA",
+  "oneLiner": "金融 RPA 头部，Ki-AgentS 企业级智能体。",
+  "description": "银行证券 RPA 头部厂商，Ki-AgentS 企业级智能体平台交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://kinginsun.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-102",
+  "name": "中关村科金",
+  "website": "https://zoneke.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "金融智能体",
+  "oneLiner": "得助智能体平台，金融营销服务场景交付。",
+  "description": "数字科技厂商，得助智能体覆盖金融营销、客服与运营场景。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": true,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://zoneke.com"
+   },
+   {
+    "type": "caict_eval",
+    "url": "https://aihub.caict.ac.cn/docs/9P49JxPnh5u8"
+   }
+  ]
+ },
+ {
+  "id": "cn-103",
+  "name": "九科信息",
+  "website": "https://bit-agent.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "RPA/流程挖掘",
+  "oneLiner": "bit-Agent 智能体，RPA+流程挖掘交付。",
+  "description": "企业级智能体与流程自动化厂商（九科信息），bit-Agent 平台交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://bit-agent.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-104",
+  "name": "联汇科技",
+  "website": "https://om-ai.cn",
+  "city": "杭州",
+  "lng": 120.1551,
+  "lat": 30.2741,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "多模态大模型",
+  "oneLiner": "多模态大模型厂商，OmAgent 平台交付。",
+  "description": "杭州多模态 AI 厂商，Om 多模态大模型 + Agent Studio 交付。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://om-ai.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-105",
+  "name": "极视角科技",
+  "website": "https://extremevision.com.cn",
+  "city": "深圳",
+  "lng": 114.0579,
+  "lat": 22.5431,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "算法商城",
+  "oneLiner": "AI 算法商城开创者，1500+ 视觉算法云边端交付。",
+  "description": "全球首家 AI 算法商城，1500 余种视觉算法覆盖 100+ 行业，服务 3000+ 政企客户；'极智'大模型智能体平台。",
+  "stage": "已上市(HKEX 6636)",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "鲁ICP备2023024729号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://extremevision.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-106",
+  "name": "阿丘科技",
+  "website": "https://aqrose.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "plat",
+  "sectorName": "平台 + 自有工程师交付",
+  "subVertical": "工业视觉",
+  "oneLiner": "AIDI 工业质检平台，产业 AI 全栈交付。",
+  "description": "工业视觉 AI 头部，AIDI 质检平台 + 私有化大模型，制造业全栈交付。",
+  "stage": "",
+  "note": "",
+  "siteStatus": "ok",
+  "icp": "京ICP备17021299号-1",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://aqrose.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-107",
+  "name": "云蝠智能",
+  "website": "https://voicebot.cn",
+  "city": "南京",
+  "lng": 118.7969,
+  "lat": 32.0603,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "语音智能体",
+  "oneLiner": "VoiceAgent 语音智能体，AICC 呼叫中心交付。",
+  "description": "AI 语音智能体厂商（南京星蝠科技），CCGPT 呼叫中心 + 智能外呼，A+ 轮融资。",
+  "stage": "",
+  "note": "真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://voicebot.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-108",
+  "name": "中大咨询",
+  "website": "https://mpgroup.cn",
+  "city": "广州",
+  "lng": 113.2644,
+  "lat": 23.1291,
+  "sector": "edge",
+  "sectorName": "边界案例",
+  "subVertical": "综合 AI 服务",
+  "oneLiner": "中国管理咨询机构 50 大，'AI+咨询+培训'整体解决方案。",
+  "description": "始于 1993 年的本土管理咨询公司，向企业提供 AI 与战略、组织、运营融合的咨询服务——管理咨询为主业、AI 为新增能力线，按标准①属边界案例。",
+  "stage": "",
+  "note": "管理咨询公司，AI 为新增业务线——边界案例",
+  "siteStatus": "ok",
+  "icp": "粤ICP备11084765号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://mpgroup.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-109",
+  "name": "君智咨询",
+  "website": "https://kmind.com.cn",
+  "city": "上海",
+  "lng": 121.4737,
+  "lat": 31.2304,
+  "sector": "edge",
+  "sectorName": "边界案例",
+  "subVertical": "综合 AI 服务",
+  "oneLiner": "本土战略咨询公司，200 余名战略顾问，推进'战略+AI'数智化。",
+  "description": "中国本土战略咨询公司，以战略咨询为主业，正在将 AI 融入咨询交付——按标准①属边界案例，用于测试'咨询建议'形态的收录边界。",
+  "stage": "",
+  "note": "战略咨询公司，AI 为新增方向——边界案例",
+  "siteStatus": "ok",
+  "icp": "沪ICP备10219779号-3",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://kmind.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-110",
+  "name": "农信数智",
+  "website": "https://nxin.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "农业大模型",
+  "oneLiner": "涉农数智化服务商，自研智农大模型为养殖与涉农金融场景交付。",
+  "description": "北京农信互联旗下， agriculture 产业互联网 + 金融科技服务商。2023 年发布百亿级'智农大模型'，2025 年上线 AI 智能体'农信小智'，覆盖猪价预测、猪病诊疗、企业数据查询——面向养殖户与涉农企业的场景化 AI 交付。入选北京市通用人工智能产业创新伙伴计划（数据伙伴）。",
+  "stage": "",
+  "note": "来源：北京市 AI 伙伴计划第二批名单；域名 nxin.com 验证为'农信互联'",
+  "siteStatus": "ok",
+  "icp": "京ICP备13013445号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://nxin.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-111",
+  "name": "锐安科技",
+  "website": "https://ruan.com.cn",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "政企安全大模型",
+  "oneLiner": "网络安全与大数据服务商，睿智大模型为公安网信政企做私有化 AI 交付。",
+  "description": "聚焦公安、网信、运营商领域的网络安全与大数据服务商。2024 年发布'睿智大模型'，支持模型微调与私有化部署，为政企提供舆情分析、智能研判、公文辅助的定制化 AI 助手——典型平台+驻场交付。入选北京市通用人工智能产业创新伙伴计划（应用伙伴）。",
+  "stage": "",
+  "note": "来源：北京市 AI 伙伴计划第二批名单；真浏览器多协议尝试仍无法访问，待人工核验",
+  "siteStatus": "js_or_waf",
+  "icp": "",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://ruan.com.cn"
+   }
+  ]
+ },
+ {
+  "id": "cn-112",
+  "name": "网梯科技",
+  "website": "https://www.whaty.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "cons",
+  "sectorName": "AI 咨询与实施",
+  "subVertical": "教育 AI 平台",
+  "oneLiner": "在线教育技术商，AI 智慧学习平台为高校职教交付。",
+  "description": "20 余年在线教育技术提供商，2025 年发布'AI 智慧学习平台'——智能答疑、个性化学习路径、自动出题、AI 课件生成，服务高校、职教与企业培训，项目制交付。入选北京市通用人工智能产业创新伙伴计划（应用伙伴）。",
+  "stage": "",
+  "note": "来源：北京市 AI 伙伴计划第二批名单",
+  "siteStatus": "ok",
+  "icp": "京ICP备08101962号-41",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": true,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.whaty.com"
+   }
+  ]
+ },
+ {
+  "id": "cn-113",
+  "name": "知呱呱",
+  "website": "http://www.zhiguagua.com",
+  "city": "北京",
+  "lng": 116.4074,
+  "lat": 39.9042,
+  "sector": "edge",
+  "sectorName": "边界案例",
+  "subVertical": "知识产权 SaaS",
+  "oneLiner": "知识产权 SaaS 平台，AI 专利撰写与检索工具——自助产品为主，边界案例。",
+  "description": "知识产权服务平台，2024 年上线'AI 专利撰写系统'与智能检索。核心为 SaaS 工具 + 专家审核，属卖自助软件许可模式，按标准②列为边界案例。入选北京市通用人工智能产业创新伙伴计划（应用伙伴）。",
+  "stage": "",
+  "note": "边界案例：知识产权 SaaS，AI 为工具属性；来源：北京市 AI 伙伴计划",
+  "siteStatus": "ok",
+  "icp": "京ICP备15033495号",
+  "caictCert": false,
+  "fdeHiring": false,
+  "hasFavicon": false,
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "http://www.zhiguagua.com"
+   }
+  ]
+ }
+]

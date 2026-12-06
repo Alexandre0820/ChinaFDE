@@ -1,0 +1,702 @@
+[
+ {
+  "id": "cn-001",
+  "name": "中科闻歌",
+  "website": "https://wenge.com",
+  "oneLiner": "中科闻歌 - 人工智能技术服务商",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备15050849号-1",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://wenge.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-002",
+  "name": "壹沓科技",
+  "website": "https://yiqitech.com",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "spam_domain",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://yiqitech.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-003",
+  "name": "实在智能",
+  "website": "https://aiare.ai",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "js_or_waf",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://aiare.ai"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-004",
+  "name": "循环智能",
+  "website": "https://rcrai.com",
+  "oneLiner": "循环智能 - 企业级大模型应用及会话智能解决方案提供商-循环智能",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备17003383号",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://rcrai.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-005",
+  "name": "心识宇宙",
+  "website": "https://mindverse.ai",
+  "oneLiner": "心识宇宙",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "浙江",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "浙ICP备2024125409号-1",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://mindverse.ai"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-006",
+  "name": "明略科技",
+  "website": "https://mininglamp.com",
+  "oneLiner": "明略科技-全球Agentic AI 第一股",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "港交所上市，Agentic AI 定位，2025H1 毛利率55.9%",
+  "stage": "已上市(HKEX 2025末)",
+  "icpBeian": "京ICP备15016868号",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://mininglamp.com"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://xueqiu.com/2055266173/395009391"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-007",
+  "name": "来也科技",
+  "website": "https://laiye.com",
+  "oneLiner": "来也科技-智能体数字员工平台-智能自动化行业领导者",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备12005413号-3",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://laiye.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-008",
+  "name": "澜码科技",
+  "website": "https://lanmatech.com",
+  "oneLiner": "Lanma Tech | Consultoría de Software y Automatización",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://lanmatech.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-009",
+  "name": "澜舟科技",
+  "website": "https://langboat.com",
+  "oneLiner": "澜舟科技-业界领先的认知智能公司",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": 2021,
+  "founders": "周明（前微软亚洲研究院副院长、ACL主席）",
+  "funding": "累计数亿元；Pre-A 2022-02 近亿元；Pre-A+ 2023-03 中关村科学城领投",
+  "stage": "Pre-A+",
+  "icpBeian": "京ICP备 2021021087号",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://langboat.com"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://www.langboat.com/about/news/2023031401"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://finance.sina.com.cn/stock/vcpe/rzdt/2023-03-14/doc-imykveix6482212.shtml"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://pitchhub.36kr.com/project/1678555363865600"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-010",
+  "name": "竹间智能",
+  "website": "https://emotibot.com",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "js_or_waf",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://emotibot.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-011",
+  "name": "达观数据",
+  "website": "https://datagrand.com",
+  "oneLiner": "达观数据- 知识管理、办公智能体AI Agent、智能文档处理专家",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "上海",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "沪ICP备15028292号-1",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://datagrand.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-012",
+  "name": "追一科技",
+  "website": "https://zhuiyi.ai",
+  "oneLiner": "追一科技 - 更美好AI世界",
+  "description": "",
+  "vertical": "AI consultancy",
+  "subVertical": "",
+  "city": "广东",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "粤ICP备16046705号",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://zhuiyi.ai"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-013",
+  "name": "九章云极",
+  "website": "https://datacanvas.com",
+  "oneLiner": "九章云极DataCanvas-人工智能基础设施及智算云提供商",
+  "description": "",
+  "vertical": "Data & AI engineering",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备13015186号-2",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://datacanvas.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-014",
+  "name": "数之联",
+  "website": "https://shuzhilian.com",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "Data & AI engineering",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "js_or_waf",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://shuzhilian.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-015",
+  "name": "神策数据",
+  "website": "https://sensorsdata.cn",
+  "oneLiner": "神策数据｜大数据分析与营销科技解决方案服务商",
+  "description": "",
+  "vertical": "Data & AI engineering",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://sensorsdata.cn"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-016",
+  "name": "中软国际",
+  "website": "https://www.chinasofti.com",
+  "oneLiner": "中软国际 - 全栈全场景AI产品和服务提供商",
+  "description": "",
+  "vertical": "IT services → AI",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备05028939号-3",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.chinasofti.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-017",
+  "name": "汉得信息",
+  "website": "https://hand-china.com",
+  "oneLiner": "上海汉得信息技术股份有限公司 | Better Experience | 汉得信息 - 汉得信息技术股份有限公司 | 汉得信息",
+  "description": "",
+  "vertical": "IT services → AI",
+  "subVertical": "",
+  "city": "上海",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "沪ICP备14039535号-1",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://hand-china.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-018",
+  "name": "神州数码",
+  "website": "https://digitalchina.com",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "IT services → AI",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "js_or_waf",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://digitalchina.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-019",
+  "name": "能科科技",
+  "website": "https://nkkj.com",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "IT services → AI",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "js_or_waf",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://nkkj.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-020",
+  "name": "赛意信息",
+  "website": "https://chinasie.com",
+  "oneLiner": "",
+  "description": "",
+  "vertical": "IT services → AI",
+  "subVertical": "",
+  "city": "",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "",
+  "siteStatus": "js_or_waf",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://chinasie.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-021",
+  "name": "软通动力",
+  "website": "https://isoftstone.com",
+  "oneLiner": "isoftstone软通动力-企业数字化转型可信赖合作伙伴",
+  "description": "",
+  "vertical": "IT services → AI",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备11019727号-2",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://isoftstone.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-022",
+  "name": "智谱",
+  "website": "https://zhipuai.cn",
+  "oneLiner": "Z.ai - Inspiring AGI to Benefit Humanity",
+  "description": "",
+  "vertical": "Lab deployment",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "京ICP备20011824号-24",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://zhipuai.cn"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-023",
+  "name": "创新奇智",
+  "website": "https://ainnovation.com",
+  "oneLiner": "创新奇智 - 企业级AI行业应用供应商",
+  "description": "",
+  "vertical": "Platform + delivery",
+  "subVertical": "",
+  "city": "山东",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "鲁ICP备2023041277号-1",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://ainnovation.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-024",
+  "name": "思谋科技",
+  "website": "https://smartmore.com",
+  "oneLiner": "SmartMore思谋科技官网 - 全球领先的工业AI智能体公司",
+  "description": "",
+  "vertical": "Platform + delivery",
+  "subVertical": "",
+  "city": "广东",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "粤ICP备2021046903号",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://smartmore.com"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-025",
+  "name": "星环科技",
+  "website": "https://transwarp.cn",
+  "oneLiner": "星环科技-构建新一代AI基础设施软件",
+  "description": "",
+  "vertical": "Platform + delivery",
+  "subVertical": "",
+  "city": "上海",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "",
+  "stage": "",
+  "icpBeian": "沪ICP备13042669号-2",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://transwarp.cn"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ },
+ {
+  "id": "cn-026",
+  "name": "第四范式",
+  "website": "https://www.4paradigm.com",
+  "oneLiner": "4Paradigm | 第四范式官网 - AI+行业大模型，推动千行百业智能化转型",
+  "description": "",
+  "vertical": "Platform + delivery",
+  "subVertical": "",
+  "city": "北京",
+  "cityNote": "ICP备案地=省级，城市需人工补",
+  "country": "China",
+  "region": "Asia-Pacific",
+  "founded": null,
+  "founders": "",
+  "funding": "2025-03~09 公开可查大订单47个；单笔近10亿元订单(2026-06披露)；2024营收52.6亿元",
+  "stage": "已上市(HKEX)",
+  "icpBeian": "京ICP备16062885号-1",
+  "siteStatus": "ok",
+  "evidence": [
+   {
+    "type": "official_site",
+    "url": "https://www.4paradigm.com"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://xueqiu.com/4329405163/354206466"
+   },
+   {
+    "type": "news_or_search",
+    "url": "https://xueqiu.com/2055266173/395009391"
+   }
+  ],
+  "lastVerified": "2026-11-05"
+ }
+]
