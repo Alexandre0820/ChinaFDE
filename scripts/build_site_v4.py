@@ -2,6 +2,7 @@
 # 构建 v4：v3 全部功能 + subVertical + 公司详情静态页 + whats-new + feed.xml + sitemap/robots
 # 用法: python3 build_site_v4.py
 import json, os, email.utils, datetime
+SITE_URL = os.environ.get('SITE_URL', 'https://alexandre0820.github.io/ChinaFDE').rstrip('/')
 BASE='/Users/shengyun/.zcode/workspace/draft-c7be9f54-052d-4b3f-a841-f9be669f029f/china-ai-deployment-map'
 fav=json.load(open(f'{BASE}/assets/favicons.json'))
 geo=open(f'{BASE}/assets/china_simplified.json').read()
@@ -155,7 +156,7 @@ for n in NEWS:
     pub=email.utils.format_datetime(dt)
     items.append(f'<item><title>{n["date"]} {n["text"]}</title><pubDate>{pub}</pubDate><guid>{n["iso"]}-{n["date"]}</guid><description>{n["text"]}</description></item>')
 feed=('<rss version="2.0"><channel><title>中国 AI 部署服务商地图 · 动态</title>'
- f'<link>http://127.0.0.1:8934/</link><description>中国 AI 部署服务商名录与市场动态，每周更新</description>'
+ f'<link>{SITE_URL}/</link><description>中国 AI 部署服务商名录与市场动态，每周更新</description>'
  f'<lastBuildDate>{email.utils.format_datetime(datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))))}</lastBuildDate>'
  + ''.join(items) + '</channel></rss>')
 open(f'{BASE}/site/feed.xml','w',encoding='utf-8').write(feed)
@@ -164,10 +165,10 @@ today=datetime.date.today().isoformat()
 urls=['/','/whats-new.html']+[f'/company/{c["id"]}.html' for c in companies]
 sm=['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in urls:
-    sm.append(f'<url><loc>http://127.0.0.1:8934{u}</loc><lastmod>{today}</lastmod></url>')
+    sm.append(f'<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>')
 sm.append('</urlset>')
 open(f'{BASE}/site/sitemap.xml','w',encoding='utf-8').write('\n'.join(sm))
-open(f'{BASE}/site/robots.txt','w',encoding='utf-8').write('User-agent: *\nAllow: /\nSitemap: http://127.0.0.1:8934/sitemap.xml\n')
+open(f'{BASE}/site/robots.txt','w',encoding='utf-8').write('User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n')
 # ---------- llms.txt / llms-full.txt / companies.json ----------
 os.makedirs(f'{BASE}/site/data',exist_ok=True)
 sec_counts={}
@@ -303,7 +304,7 @@ for i,(c,sc,comp_pct,cls,lab) in enumerate(rank,1):
 rpage=RHEAD.replace('{CSS}',RCSS).replace('{N}',str(len(rank))).replace('{ROWS}',chr(10).join(rows))
 open(f'{BASE}/site/ranking.html','w',encoding='utf-8').write(rpage)
 # sitemap/llms/footer 加榜单链接
-sm=open(f'{BASE}/site/sitemap.xml').read().replace('</urlset>','<url><loc>http://127.0.0.1:8934/ranking.html</loc><lastmod>2026-11-16</lastmod></url></urlset>')
+sm=open(f'{BASE}/site/sitemap.xml').read().replace('</urlset>','<url><loc>{SITE_URL}/ranking.html</loc><lastmod>2026-11-16</lastmod></url></urlset>')
 open(f'{BASE}/site/sitemap.xml','w',encoding='utf-8').write(sm)
 ft=open(f'{BASE}/site/index.html').read()
 ft=ft.replace('<a href="whats-new.html">动态</a>','<a href="ranking.html">观察榜</a> · <a href="whats-new.html">动态</a>')

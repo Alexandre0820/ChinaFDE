@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FDE 交付商观察榜 v1（Beta）- 中国 AI 部署服务商地图</title>
+<meta name="description" content="基于公开可验证证据的中国 AI 交付服务商评分榜：交付证据力/规模/AI 原生度/可验证性/动量五维，每个分数可溯源。">
+<style>:root{--bg:#faf9f7;--fg:#1a1a1a;--mut:#6b6b6b;--line:#e5e2dd;--card:#fff;--acc:#1a5c3f}
+body{background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,'PingFang SC','Noto Sans SC',sans-serif;margin:0}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px}
+h1{font-size:24px;margin:0 0 6px}
+.sub{color:var(--mut);font-size:13px;margin-bottom:18px}
+.rubric{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:14px 18px;font-size:13.5px;color:#444;margin-bottom:20px;line-height:1.9}
+table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th{background:#f0efe9;color:var(--mut);font-weight:400;text-align:left;padding:8px 10px}
+td{padding:8px 10px;border-top:1px solid var(--line)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.total{font-weight:600;color:var(--acc)}
+.comp-high{color:var(--acc)}.comp-mid{color:#9a6d13}.comp-low{color:#a33a2a}
+.crumb{font-size:13px;margin-bottom:16px}
+.updated{margin-top:18px;font-size:12px;color:var(--mut)}</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="index.html">← 返回地图</a> · <a href="whats-new.html">动态</a></p>
+<h1>FDE 交付商观察榜 v1（Beta）</h1>
+<p class="sub">覆盖"AI 咨询与实施"+"平台 + 自有工程师交付"两类共 56 家 · 大模型厂与边界案例不参与 · 数据截止 2026-11 · 每季度复核</p>
+<div class="rubric">
+<b>评分公式（全部基于公开可验证字段，满分 100）：</b><br>
+① 交付证据力 30 分＝证据条数（≥3 条=20，2 条=12，1 条=6）＋描述含"订单/中标"加分（≤10）<br>＋信通院可信AI评估通过 +8
+② 规模与营收 25 分＝已上市 22 / 独角兽 15 / 有融资 10 / 未披露 3<br>
+③ AI 原生度 20 分＝自研平台或大模型关键词 10 ＋ 智能体定位 5 ＋ 外部佐证 5<br>
+④ 可验证性 15 分＝官网已验证 15 / 域名待核实 5 / 域名异常 0 / 待人工核验 7<br>
+⑤ 动量 10 分＝进入动态库 10 / 多证据 5<br>
+数据完备度＝(阶段+ICP+外部佐证+描述+logo) 五项可得比例；&lt;50% 的公司进"观察"档，分数仅供参考。
+</div>
+<table>
+<tr><th>#</th><th>公司</th><th>城市</th><th>子类</th><th>交付</th><th>规模</th><th>原生</th><th>验证</th><th>动量</th><th>总分</th><th>完备度</th></tr>
+<tr><td class='num'>1</td><td><a href='company/cn-016.html'>第四范式</a></td><td>北京</td><td>AI 平台</td><td class='num'>30</td><td class='num'>22</td><td class='num'>15</td><td class='num'>15</td><td class='num'>10</td><td class='num total'>92</td><td class='comp-high'>80% 完备</td></tr>
+<tr><td class='num'>2</td><td><a href='company/cn-009.html'>澜舟科技</a></td><td>北京</td><td>金融大模型</td><td class='num'>30</td><td class='num'>3</td><td class='num'>20</td><td class='num'>15</td><td class='num'>10</td><td class='num total'>78</td><td class='comp-high'>100% 完备</td></tr>
+<tr><td class='num'>3</td><td><a href='company/cn-018.html'>创新奇智</a></td><td>青岛</td><td>工业视觉</td><td class='num'>20</td><td class='num'>22</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>72</td><td class='comp-high'>100% 完备</td></tr>
+<tr><td class='num'>4</td><td><a href='company/cn-093.html'>科大讯飞</a></td><td>合肥</td><td>语音与行业大模型</td><td class='num'>20</td><td class='num'>22</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>72</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>5</td><td><a href='company/cn-001.html'>明略科技</a></td><td>北京</td><td>营销与营运智能体</td><td class='num'>12</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>10</td><td class='num total'>69</td><td class='comp-high'>100% 完备</td></tr>
+<tr><td class='num'>6</td><td><a href='company/cn-011.html'>澜码科技</a></td><td>上海</td><td>企业 Agent 平台</td><td class='num'>20</td><td class='num'>3</td><td class='num'>20</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>58</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>7</td><td><a href='company/cn-079.html'>弘玑 Cyclone</a></td><td>上海</td><td>RPA/数字员工</td><td class='num'>20</td><td class='num'>3</td><td class='num'>20</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>58</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>8</td><td><a href='company/cn-098.html'>开普云</a></td><td>北京</td><td>政务智能体</td><td class='num'>6</td><td class='num'>22</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>58</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>9</td><td><a href='company/cn-002.html'>中科闻歌</a></td><td>北京</td><td>政务与媒体智能</td><td class='num'>20</td><td class='num'>3</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>10</td><td><a href='company/cn-030.html'>云从科技</a></td><td>广州</td><td>人机协同操作系统</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>11</td><td><a href='company/cn-031.html'>云知声</a></td><td>北京</td><td>医疗与物联大模型</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>12</td><td><a href='company/cn-036.html'>深演智能</a></td><td>北京</td><td>AI 营销决策</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>13</td><td><a href='company/cn-049.html'>拓尔思</a></td><td>北京</td><td>NLP 与语义智能</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>14</td><td><a href='company/cn-061.html'>中控技术</a></td><td>杭州</td><td>工业软件/时序大模型</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>15</td><td><a href='company/cn-066.html'>汉王科技</a></td><td>北京</td><td>OCR 与文本识别</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>16</td><td><a href='company/cn-105.html'>极视角科技</a></td><td>深圳</td><td>算法商城</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>53</td><td class='comp-high'>80% 完备</td></tr>
+<tr><td class='num'>17</td><td><a href='company/cn-007.html'>实在智能</a></td><td>杭州</td><td>RPA/数字员工</td><td class='num'>20</td><td class='num'>3</td><td class='num'>20</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>50</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>18</td><td><a href='company/cn-102.html'>中关村科金</a></td><td>北京</td><td>金融智能体</td><td class='num'>20</td><td class='num'>3</td><td class='num'>20</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>50</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>19</td><td><a href='company/cn-028.html'>百融云创</a></td><td>北京</td><td>金融风控 AI</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>45</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>20</td><td><a href='company/cn-062.html'>宝信软件</a></td><td>上海</td><td>钢铁工业互联网</td><td class='num'>6</td><td class='num'>22</td><td class='num'>10</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>45</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>21</td><td><a href='company/cn-032.html'>格灵深瞳</a></td><td>北京</td><td>计算机视觉</td><td class='num'>6</td><td class='num'>22</td><td class='num'>0</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>43</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>22</td><td><a href='company/cn-005.html'>追一科技</a></td><td>深圳</td><td>数字员工与客服</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>39</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>23</td><td><a href='company/cn-085.html'>轻流</a></td><td>上海</td><td>无代码+Agent</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>39</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>24</td><td><a href='company/cn-086.html'>集简云</a></td><td>上海</td><td>集成自动化</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>39</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>25</td><td><a href='company/cn-088.html'>天壤科技</a></td><td>上海</td><td>Agent 基础设施</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>39</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>26</td><td><a href='company/cn-003.html'>达观数据</a></td><td>上海</td><td>文档智能</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>27</td><td><a href='company/cn-006.html'>循环智能</a></td><td>北京</td><td>会话智能</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>28</td><td><a href='company/cn-008.html'>来也科技</a></td><td>北京</td><td>RPA/数字员工</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>29</td><td><a href='company/cn-017.html'>思谋科技</a></td><td>深圳</td><td>工业视觉</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>30</td><td><a href='company/cn-027.html'>云徙科技</a></td><td>杭州</td><td>消费与汽车数字中台</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>31</td><td><a href='company/cn-029.html'>同盾科技</a></td><td>杭州</td><td>智能风控</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>32</td><td><a href='company/cn-075.html'>联影智能</a></td><td>上海</td><td>医疗影像 AI</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>33</td><td><a href='company/cn-087.html'>语灵 Dify</a></td><td>苏州</td><td>开发者平台</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>34</td><td><a href='company/cn-094.html'>海尔卡奥斯</a></td><td>青岛</td><td>工业互联网</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>35</td><td><a href='company/cn-095.html'>格创东智</a></td><td>深圳</td><td>工业互联网</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>36</td><td><a href='company/cn-099.html'>数商云</a></td><td>广州</td><td>电商数字化</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>37</td><td><a href='company/cn-106.html'>阿丘科技</a></td><td>北京</td><td>工业视觉</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>38</td><td><a href='company/cn-110.html'>农信数智</a></td><td>北京</td><td>农业大模型</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>39</td><td><a href='company/cn-112.html'>网梯科技</a></td><td>北京</td><td>教育 AI 平台</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>34</td><td class='comp-mid'>60% 部分</td></tr>
+<tr><td class='num'>40</td><td><a href='company/cn-089.html'>斑头雁智能</a></td><td>北京</td><td>企业 Agent 平台</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>31</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>41</td><td><a href='company/cn-090.html'>极简未来</a></td><td>北京</td><td>Agent 开发平台</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>31</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>42</td><td><a href='company/cn-100.html'>容智信息</a></td><td>上海</td><td>RPA/数字员工</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>31</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>43</td><td><a href='company/cn-101.html'>金智维</a></td><td>珠海</td><td>金融 RPA</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>31</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>44</td><td><a href='company/cn-103.html'>九科信息</a></td><td>北京</td><td>RPA/流程挖掘</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>31</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>45</td><td><a href='company/cn-104.html'>联汇科技</a></td><td>杭州</td><td>多模态大模型</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>31</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>46</td><td><a href='company/cn-107.html'>云蝠智能</a></td><td>南京</td><td>语音智能体</td><td class='num'>6</td><td class='num'>3</td><td class='num'>5</td><td class='num'>7</td><td class='num'>10</td><td class='num total'>31</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>47</td><td><a href='company/cn-083.html'>硅基智能</a></td><td>南京</td><td>数字人</td><td class='num'>6</td><td class='num'>3</td><td class='num'>15</td><td class='num'>5</td><td class='num'>0</td><td class='num total'>29</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>48</td><td><a href='company/cn-010.html'>壹沓科技</a></td><td>上海</td><td>供应链数字员工</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>26</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>49</td><td><a href='company/cn-111.html'>锐安科技</a></td><td>北京</td><td>政企安全大模型</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>26</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>50</td><td><a href='company/cn-035.html'>特斯联</a></td><td>北京</td><td>AIoT 智慧城市</td><td class='num'>6</td><td class='num'>3</td><td class='num'>10</td><td class='num'>5</td><td class='num'>0</td><td class='num total'>24</td><td class='comp-low'>40% 观察</td></tr>
+<tr><td class='num'>51</td><td><a href='company/cn-077.html'>梅卡曼德</a></td><td>北京</td><td>机器人视觉</td><td class='num'>6</td><td class='num'>3</td><td class='num'>0</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>24</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>52</td><td><a href='company/cn-078.html'>数坤科技</a></td><td>北京</td><td>医疗影像 AI</td><td class='num'>6</td><td class='num'>3</td><td class='num'>0</td><td class='num'>15</td><td class='num'>0</td><td class='num total'>24</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>53</td><td><a href='company/cn-004.html'>竹间智能</a></td><td>上海</td><td>对话式 AI</td><td class='num'>6</td><td class='num'>3</td><td class='num'>0</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>16</td><td class='comp-low'>20% 观察</td></tr>
+<tr><td class='num'>54</td><td><a href='company/cn-034.html'>澎思科技</a></td><td>北京</td><td>安防视觉</td><td class='num'>6</td><td class='num'>3</td><td class='num'>0</td><td class='num'>7</td><td class='num'>0</td><td class='num total'>16</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>55</td><td><a href='company/cn-076.html'>极飞科技</a></td><td>广州</td><td>农业科技</td><td class='num'>6</td><td class='num'>3</td><td class='num'>0</td><td class='num'>5</td><td class='num'>0</td><td class='num total'>14</td><td class='comp-low'>0% 观察</td></tr>
+<tr><td class='num'>56</td><td><a href='company/cn-033.html'>深兰科技</a></td><td>上海</td><td>自动驾驶与工业 AI</td><td class='num'>6</td><td class='num'>3</td><td class='num'>0</td><td class='num'>0</td><td class='num'>0</td><td class='num total'>9</td><td class='comp-low'>20% 观察</td></tr>
+</table>
+<p class="updated">方法论与原始数据公开：<a href="data/companies.json">companies.json</a> · <a href="llms.txt">llms.txt</a> · 免责声明：本榜为公开证据自动评分，不构成商业推荐；公司可提交证据更正（数据更正通道见"关于本图"）。</p>
+</div></body></html>

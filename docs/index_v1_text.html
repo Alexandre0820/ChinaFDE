@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国 AI 部署服务商地图（MVP）</title>
+<meta name="description" content="收录以 AI 部署为主业的中国服务商：AI 咨询实施、数据与 AI 工程、平台自带交付、IT 服务商转型、大模型厂部署。26 家种子公司，含官网验证、ICP 备案与公开证据链接，每周更新。">
+<style>
+:root{--bg:#faf9f7;--fg:#1a1a1a;--mut:#6b6b6b;--line:#e5e2dd;--card:#ffffff;--acc:#1a5c3f;--acc2:#c8a24b;--tag:#eef3ef}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;background:rgba(250,249,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:9}
+.top .wrap{display:flex;align-items:center;gap:14px;height:54px}
+.brand{font-weight:600;letter-spacing:.5px}
+.brand small{color:var(--mut);font-weight:400;margin-left:8px}
+.topstats{display:flex;gap:14px;margin-left:auto;font-size:13px;color:var(--mut)}
+.topstats b{color:var(--fg)}
+.hero{padding:56px 0 8px}
+.hero h1{font-size:32px;line-height:1.3;letter-spacing:1px}
+.hero p.sub{color:var(--mut);margin-top:10px;max-width:720px}
+.criteria{margin:22px 0 6px;border-left:3px solid var(--acc);padding:10px 16px;background:var(--card);font-size:14px;color:var(--mut)}
+.criteria b{color:var(--fg)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 8px;position:sticky;top:54px;background:var(--bg);padding:10px 0;z-index:8}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 13px;font-size:13px;cursor:pointer;color:var(--fg)}
+.pill.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.toolbar input{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:13px;width:210px;background:var(--card);color:var(--fg);outline:none}
+.toolbar input:focus{border-color:var(--acc)}
+.toolbar select{border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:13px;background:var(--card);color:var(--fg)}
+.count{margin-left:auto;font-size:13px;color:var(--mut)}
+.dist{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+.dist .d{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:13px;color:var(--mut)}
+.dist .d b{color:var(--fg);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin:14px 0 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.card .nm{font-weight:600;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card .nm a{color:var(--fg)}
+.card .meta{display:flex;gap:6px;flex-wrap:wrap;font-size:12px}
+.tag{background:var(--tag);color:var(--acc);border-radius:5px;padding:1px 8px}
+.tag.gray{background:#f0efe9;color:var(--mut)}
+.tag.gold{background:#f7efe0;color:#8a6d1f}
+.card .ol{font-size:13.5px;color:#333;flex:1}
+.card .foot{font-size:12px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.badge{font-size:11px;border-radius:4px;padding:1px 6px}
+.badge.ok{background:#e8f1ec;color:var(--acc)}
+.badge.warn{background:#fdf3e3;color:#9a6b13}
+.badge.bad{background:#fbe9e7;color:#a33a2a}
+.news{border-top:1px solid var(--line);padding:28px 0 10px}
+.news h2,.about h2{font-size:20px;margin-bottom:12px;letter-spacing:.5px}
+.news li{margin:8px 0 8px 18px;color:#333;font-size:14px}
+.about{border-top:1px solid var(--line);padding:28px 0 60px;color:var(--mut);font-size:14px}
+.about code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:12px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mut);font-size:13px}
+@media(max-width:640px){.topstats{display:none}.hero h1{font-size:26px}.toolbar input{width:100%;flex:1}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="brand">中国 AI 部署服务商地图<small>China AI Deployment Map · MVP</small></span>
+<div class="topstats"><span><b>26</b> 家</span><span><b>6</b> 类</span><span><b>7</b> 省市</span><span><b>10</b> 家已上市</span></div></div></header>
+
+<div class="wrap">
+<section class="hero">
+<h1>把 AI 从试点带进生产的中国公司</h1>
+<p class="sub">收录以 AI 部署为主业的服务商：帮其他组织把 AI 用起来——咨询、在客户数据与工具上构建系统、并常常负责后续运营。参照 aideploymentfirms.com 的分类与证据标准，结合中国数据源（ICP 备案、招标、公开报道）本地化。当前为 <b>26 家种子公司</b>，用于验证数据环路。</p>
+<div class="criteria"><b>收录标准（中国版）：</b>① AI 是主业，不是大机构里的一个部门；② 围绕客户交付（驻场/定制/托管），而非卖自助软件licence；③ 独立实体且有公开证据——具名客户、中标公告、融资披露、官网可验证。</div>
+<div class="dist" id="dist"></div>
+</section>
+
+<div class="toolbar">
+<div class="pill on" data-sector="all">全部</div>
+<div class="pill" data-sector="cons">AI 咨询与实施</div><div class="pill" data-sector="dataeng">数据与 AI 工程</div><div class="pill" data-sector="plat">平台 + 自有工程师交付</div><div class="pill" data-sector="itsv">IT 服务商 AI 转型</div><div class="pill" data-sector="lab">大模型厂部署</div><div class="pill" data-sector="edge">边界案例</div>
+<select id="prov"><option value="all">全部省市</option></select>
+<input id="q" type="search" placeholder="搜索名称 / 描述 / 城市…">
+<span class="count" id="count"></span>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<section class="news">
+<h2>本周动态</h2>
+<ul>
+<li><b>2026-06</b>　第四范式获单笔近 10 亿元订单，约为其 2026Q1 营收的 70%。<a href="https://xueqiu.com/2055266173/395009391" target="_blank" rel="noopener">雪球 ↗</a></li>
+<li><b>2025-09</b>　第四范式 2025 年 3–9 月公开可查大订单 47 个。<a href="https://xueqiu.com/4329405163/354206466" target="_blank" rel="noopener">雪球 ↗</a></li>
+<li><b>2025 末</b>　明略科技登陆港交所，定位"全球 Agentic AI 第一股"，2025H1 毛利率 55.9%。</li>
+<li><b>2023-03</b>　澜舟科技完成数亿元 Pre-A+ 轮，中关村科学城公司领投。<a href="https://www.langboat.com/about/news/2023031401" target="_blank" rel="noopener">官网 ↗</a></li>
+</ul>
+</section>
+
+<section class="about">
+<h2>关于本图</h2>
+<p>· 数据文件：<code>seed/companies_seed.json</code> · <code>companies_seed.csv</code>（开放下载，含每条事实的证据链接）</p>
+<p>· 给 AI 工具的摘要：本页为"中国 AI 部署服务商"结构化名录，字段含官网/城市/类别/阶段/ICP 备案/证据链接，数据可直接以 JSON 引用。</p>
+<p>· 已知局限：6 家官网为 JS 渲染待人工复核，1 家域名异常；员工数与未上市公司营收暂缺（需企查查/年报接入）。</p>
+</section>
+
+<footer>中国 AI 部署服务商地图 · MVP 数据环路验证版 · 2026-11-05 · 参照 Eilla AI 的 aideploymentfirms.com 方法论本地化</footer>
+</div>
+<script>
+const DATA = {"stats": {"companies": 26, "sectors": 6, "cities": 7, "listed": 10, "verified": 3}, "provinces": [["北京", 12], ["上海", 6], ["杭州", 3], ["深圳", 2], ["成都", 1], ["青岛", 1], ["广州", 1]], "companies": [{"name": "明略科技", "website": "https://mininglamp.com", "city": "北京", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "企业级数据智能与 Agentic AI 服务商，深耕营销与营运场景，2025 年末登陆港交所。", "stage": "已上市(HKEX)", "note": "", "siteStatus": "ok", "icp": "京ICP备15016868号", "evidence": [{"type": "official_site", "url": "https://mininglamp.com"}, {"type": "news_or_search", "url": "https://xueqiu.com/2055266173/395009391"}]}, {"name": "中科闻歌", "website": "https://wenge.com", "city": "北京", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "人工智能技术服务商：面向媒体、政务、安防输出大数据与认知智能解决方案。", "stage": "", "note": "", "siteStatus": "ok", "icp": "京ICP备15050849号-1", "evidence": [{"type": "official_site", "url": "https://wenge.com"}]}, {"name": "达观数据", "website": "https://datagrand.com", "city": "上海", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "文档智能服务商，以 NLP+RPA 为金融、政务客户做文档审核与知识管理。", "stage": "", "note": "", "siteStatus": "ok", "icp": "沪ICP备15028292号-1", "evidence": [{"type": "official_site", "url": "https://datagrand.com"}]}, {"name": "竹间智能", "website": "https://emotibot.com", "city": "上海", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "NLP 与多模态情感计算，企业级对话式 AI 与认知应用。", "stage": "", "note": "官网 JS 渲染，待人工复核", "siteStatus": "js_or_waf", "icp": "", "evidence": [{"type": "official_site", "url": "https://emotibot.com"}]}, {"name": "追一科技", "website": "https://zhuiyi.ai", "city": "深圳", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "企业级大模型与数字员工提供商，主打客服、营销、运营场景。", "stage": "", "note": "", "siteStatus": "ok", "icp": "粤ICP备16046705号", "evidence": [{"type": "official_site", "url": "https://zhuiyi.ai"}]}, {"name": "循环智能", "website": "https://rcrai.com", "city": "北京", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "企业级大模型应用与会话智能方案商，深耕销售与服务场景的人效提升。", "stage": "", "note": "", "siteStatus": "ok", "icp": "京ICP备17003383号", "evidence": [{"type": "official_site", "url": "https://rcrai.com"}]}, {"name": "实在智能", "website": "https://aiare.ai", "city": "杭州", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "RPA+Agent 厂商，'TARS' 大模型驱动的数字员工。", "stage": "", "note": "官网待复核", "siteStatus": "js_or_waf", "icp": "", "evidence": [{"type": "official_site", "url": "https://aiare.ai"}]}, {"name": "来也科技", "website": "https://laiye.com", "city": "北京", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "RPA + 对话式 AI 平台（来也 UiBot），为政企客户构建数字化劳动力。", "stage": "", "note": "", "siteStatus": "ok", "icp": "京ICP备12005413号-3", "evidence": [{"type": "official_site", "url": "https://laiye.com"}]}, {"name": "澜舟科技", "website": "https://langboat.com", "city": "北京", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "孟子大模型厂商，聚焦金融等领域的企业级智能体与可信 AI；周明（前 MSRA 副院长）2021 年创办。", "stage": "Pre-A+，累计数亿元", "note": "创始人背景/融资已验证", "siteStatus": "ok", "icp": "京ICP备 2021021087号", "evidence": [{"type": "official_site", "url": "https://langboat.com"}, {"type": "news_or_search", "url": "https://www.langboat.com/about/news/2023031401"}, {"type": "news_or_search", "url": "https://finance.sina.com.cn/stock/vcpe/rzdt/2023-03-14/doc-imykveix6482212.shtml"}]}, {"name": "壹沓科技", "website": "https://yiqitech.com", "city": "上海", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "数字机器人 + 供应链大模型，物流与外贸场景。", "stage": "", "note": "域名返回异常内容，官网待确认", "siteStatus": "spam_domain", "icp": "", "evidence": [{"type": "official_site", "url": "https://yiqitech.com"}]}, {"name": "澜码科技", "website": "https://lanmatech.com", "city": "上海", "sector": "cons", "sectorName": "AI 咨询与实施", "oneLiner": "企业级 Agent 平台（AskX），打造'专家数字员工'。", "stage": "", "note": "", "siteStatus": "ok", "icp": "", "evidence": [{"type": "official_site", "url": "https://lanmatech.com"}]}, {"name": "九章云极", "website": "https://datacanvas.com", "city": "北京", "sector": "dataeng", "sectorName": "数据与 AI 工程", "oneLiner": "DataCanvas AI 基础软件：数据科学平台与 MLOps，含交付服务。", "stage": "", "note": "", "siteStatus": "ok", "icp": "京ICP备13015186号-2", "evidence": [{"type": "official_site", "url": "https://datacanvas.com"}]}, {"name": "星环科技", "website": "https://transwarp.cn", "city": "上海", "sector": "dataeng", "sectorName": "数据与 AI 工程", "oneLiner": "大数据基础平台厂商（Transwarp），向量数据库与大模型工具链，含行业交付。", "stage": "已上市(A股科创板)", "note": "", "siteStatus": "ok", "icp": "沪ICP备13042669号-2", "evidence": [{"type": "official_site", "url": "https://transwarp.cn"}]}, {"name": "神策数据", "website": "https://sensorsdata.cn", "city": "杭州", "sector": "dataeng", "sectorName": "数据与 AI 工程", "oneLiner": "用户行为分析平台 + 数据建设服务。", "stage": "", "note": "", "siteStatus": "ok", "icp": "", "evidence": [{"type": "official_site", "url": "https://sensorsdata.cn"}]}, {"name": "数之联", "website": "https://shuzhilian.com", "city": "成都", "sector": "dataeng", "sectorName": "数据与 AI 工程", "oneLiner": "工业大数据与 AI，面板/半导体质检场景。", "stage": "", "note": "官网待复核", "siteStatus": "js_or_waf", "icp": "", "evidence": [{"type": "official_site", "url": "https://shuzhilian.com"}]}, {"name": "第四范式", "website": "https://www.4paradigm.com", "city": "北京", "sector": "plat", "sectorName": "平台 + 自有工程师交付", "oneLiner": "AI 平台 + 行业大模型交付（先知平台）；2025.3–9 公开可查大订单 47 个。", "stage": "已上市(HKEX)", "note": "融资/订单已验证", "siteStatus": "ok", "icp": "京ICP备16062885号-1", "evidence": [{"type": "official_site", "url": "https://www.4paradigm.com"}, {"type": "news_or_search", "url": "https://xueqiu.com/4329405163/354206466"}, {"type": "news_or_search", "url": "https://xueqiu.com/2055266173/395009391"}]}, {"name": "思谋科技", "website": "https://smartmore.com", "city": "深圳", "sector": "plat", "sectorName": "平台 + 自有工程师交付", "oneLiner": "智能制造视觉平台 + 交付，AI 质检出海（港深双总部）。", "stage": "", "note": "", "siteStatus": "ok", "icp": "粤ICP备2021046903号", "evidence": [{"type": "official_site", "url": "https://smartmore.com"}]}, {"name": "创新奇智", "website": "https://ainnovation.com", "city": "青岛", "sector": "plat", "sectorName": "平台 + 自有工程师交付", "oneLiner": "工业 AI 平台 MachineVision Pro，面向制造与金融的场景化 AI 交付。", "stage": "已上市(HKEX)", "note": "Eilla 地图唯一收录的中国大陆公司", "siteStatus": "ok", "icp": "鲁ICP备2023041277号-1", "evidence": [{"type": "official_site", "url": "https://ainnovation.com"}]}, {"name": "软通动力", "website": "https://isoftstone.com", "city": "北京", "sector": "itsv", "sectorName": "IT 服务商 AI 转型", "oneLiner": "IT 服务商 AI 转型代表：软件与智能服务，深度绑定华为生态。", "stage": "已上市(A股)", "note": "", "siteStatus": "ok", "icp": "京ICP备11019727号-2", "evidence": [{"type": "official_site", "url": "https://isoftstone.com"}]}, {"name": "神州数码", "website": "https://digitalchina.com", "city": "北京", "sector": "itsv", "sectorName": "IT 服务商 AI 转型", "oneLiner": "云与数字化服务商：MaaS、AI 基础设施分销 + 行业交付。", "stage": "已上市(A股)", "note": "官网 JS 渲染，待复核", "siteStatus": "js_or_waf", "icp": "", "evidence": [{"type": "official_site", "url": "https://digitalchina.com"}]}, {"name": "中软国际", "website": "https://www.chinasofti.com", "city": "北京", "sector": "itsv", "sectorName": "IT 服务商 AI 转型", "oneLiner": "全栈全场景 AI 产品和服务提供商，解放号 + 鸿蒙生态交付。", "stage": "已上市(HKEX)", "note": "", "siteStatus": "ok", "icp": "京ICP备05028939号-3", "evidence": [{"type": "official_site", "url": "https://www.chinasofti.com"}]}, {"name": "汉得信息", "website": "https://hand-china.com", "city": "上海", "sector": "itsv", "sectorName": "IT 服务商 AI 转型", "oneLiner": "企业数字化咨询与实施，从 ERP 走向 AI 智能化改造。", "stage": "已上市(A股)", "note": "", "siteStatus": "ok", "icp": "沪ICP备14039535号-1", "evidence": [{"type": "official_site", "url": "https://hand-china.com"}]}, {"name": "赛意信息", "website": "https://chinasie.com", "city": "广州", "sector": "itsv", "sectorName": "IT 服务商 AI 转型", "oneLiner": "泛 ERP + 工业软件厂商的企业 AI 应用实施。", "stage": "已上市(A股)", "note": "官网待复核", "siteStatus": "js_or_waf", "icp": "", "evidence": [{"type": "official_site", "url": "https://chinasie.com"}]}, {"name": "能科科技", "website": "https://nkkj.com", "city": "北京", "sector": "itsv", "sectorName": "IT 服务商 AI 转型", "oneLiner": "智能制造与数字孪生，高端制造/军工 AI 交付。", "stage": "已上市(A股)", "note": "官网待复核", "siteStatus": "js_or_waf", "icp": "", "evidence": [{"type": "official_site", "url": "https://nkkj.com"}]}, {"name": "智谱", "website": "https://zhipuai.cn", "city": "北京", "sector": "lab", "sectorName": "大模型厂部署", "oneLiner": "GLM 大模型厂商，自建行业交付团队服务 ToB/ToG，'大模型厂下场做部署'的中国样本。", "stage": "独角兽", "note": "", "siteStatus": "ok", "icp": "京ICP备20011824号-24", "evidence": [{"type": "official_site", "url": "https://zhipuai.cn"}]}, {"name": "心识宇宙", "website": "https://mindverse.ai", "city": "杭州", "sector": "edge", "sectorName": "边界案例", "oneLiner": "Me.bot 个人 AI 助理——C 端自服务产品，按收录标准第 2 条属边界案例，用于测试标准。", "stage": "", "note": "ICP 在浙江，总部北京", "siteStatus": "ok", "icp": "浙ICP备2024125409号-1", "evidence": [{"type": "official_site", "url": "https://mindverse.ai"}]}]};
+const grid=document.getElementById('grid');
+const SEC_ORDER=["cons","dataeng","plat","itsv","lab","edge"];
+DATA.companies.sort((a,b)=>SEC_ORDER.indexOf(a.sector)-SEC_ORDER.indexOf(b.sector)||a.name.localeCompare(b.name,'zh'));
+function badge(st){
+  if(st==='ok')return '<span class="badge ok">官网已验证</span>';
+  if(st==='spam_domain')return '<span class="badge bad">域名异常·待人工</span>';
+  return '<span class="badge warn">JS渲染·待人工</span>';
+}
+function render(list){
+  grid.innerHTML=list.map(c=>`
+    <div class="card" data-sector="${c.sector}" data-city="${c.city}" data-text="${(c.name+c.oneLiner+c.city).toLowerCase()}">
+      <div class="nm"><a href="${c.website}" target="_blank" rel="noopener">${c.name}</a>${badge(c.siteStatus)}</div>
+      <div class="meta"><span class="tag">${c.sectorName}</span><span class="tag gray">${c.city}</span>${c.stage?`<span class="tag gold">${c.stage}</span>`:''}</div>
+      <div class="ol">${c.oneLiner}</div>
+      ${c.note?`<div class="ol" style="color:#8a6d1f;font-size:12.5px">※ ${c.note}</div>`:''}
+      <div class="foot"><span>证据 ${c.evidence.length} 条</span>${c.icp?`<span>ICP ${c.icp.split('；')[0]}</span>`:''}${c.evidence.length>1?`<a href="${c.evidence[1].url}" target="_blank" rel="noopener">新闻/订单佐证 ↗</a>`:''}</div>
+    </div>`).join('');
+}
+let sector='all',prov='all',q='';
+function apply(){
+  const list=DATA.companies.filter(c=>(sector==='all'||c.sector===sector)&&(prov==='all'||c.city===prov)&&(!q||(c.name+c.oneLiner+c.city).toLowerCase().includes(q)));
+  render(list);
+  document.getElementById('count').textContent=`${list.length} / ${DATA.companies.length} 家`;
+}
+const pills=document.querySelectorAll('.pill');
+pills.forEach(p=>p.onclick=()=>{pills.forEach(x=>x.classList.remove('on'));p.classList.add('on');sector=p.dataset.sector;apply();});
+document.getElementById('prov').onchange=e=>{prov=e.target.value;apply();};
+document.getElementById('q').oninput=e=>{q=e.target.value.trim().toLowerCase();apply();};
+const sel=document.getElementById('prov');
+[...new Set(DATA.companies.map(c=>c.city))].sort().forEach(ct=>{const o=document.createElement('option');o.value=ct;o.textContent=ct;sel.appendChild(o);});
+document.getElementById('dist').innerHTML=DATA.provinces.map(([ct,n])=>`<div class="d">${ct} <b>${n}</b></div>`).join('');
+apply();
+</script>
+</body>
+</html>
